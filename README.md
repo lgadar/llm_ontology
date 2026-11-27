@@ -1,6 +1,6 @@
 # Turning Unstructured Textual Feedback into Traceable Problem Priorities: An Ontology-Guided LLM Pipeline and Its Validation
 
-**László Gadár, Éva Bodnár, János Abonyi**
+**authors**
 
 Supplementary materials for the manuscript submitted to *Information Processing & Management*.
 
