@@ -1,0 +1,12 @@
+variant,ref,rho,tau,top10
+Conditional prevalence $W^{-}$ instead of $W$,R,1.0,1.0,10/10
+"Prevalence only, no severity",R,0.9933026670583612,0.947045430009686,9/10
+Sentiment severity only ($\alpha=1$),R,0.9977015226741068,0.9692355532037904,9/10
+LLM severity only ($\alpha=0$),R,0.9995493713762214,0.9904913881286276,10/10
+"Severity only, no prevalence",R,0.4340208165409626,0.2987260639375537,1/10
+Opinion counts instead of course-level de-duplication,R,0.9881487556953048,0.9184377173703762,9/10
+"Exposure only, no severity",I,0.9467485766651476,0.8145861946952181,5/10
+Linear instead of logarithmic exposure,I,0.9705167665640692,0.8645235361653271,6/10
+Sentiment severity only ($\alpha=1$),I,0.9770319184067282,0.879288081398562,9/10
+LLM severity only ($\alpha=0$),I,0.997256031487376,0.9672420182602308,10/10
+Impact index $I$ compared with risk index $R$,R,0.9497957304432034,0.8071788257728986,6/10
