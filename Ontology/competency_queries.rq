@@ -1,0 +1,12 @@
+# Q1 severe and widespread categories
+PREFIX fb: <https://w3id.org/feedback-problem-map/schema#> PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?asp ?sub ?F ?S WHERE { ?c a fb:ProblemCategory ; fb:affectedUnits ?F ; fb:severity ?S ; fb:categoryAspect/skos:prefLabel ?asp ; fb:categorySubaspect/skos:prefLabel ?sub .
+FILTER(lang(?asp)='en' && lang(?sub)='en' && ?S >= 8 && ?F >= 40) } ORDER BY DESC(?F)
+
+# Q2 integrity: sub-aspect narrower than its aspect
+PREFIX fb: <https://w3id.org/feedback-problem-map/schema#> PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?c WHERE { ?c fb:categoryAspect ?a ; fb:categorySubaspect ?s . FILTER NOT EXISTS { ?s skos:broader ?a } }
+
+# Q3 sub-aspects per aspect
+PREFIX fb: <https://w3id.org/feedback-problem-map/schema#> PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?asp (COUNT(?s) AS ?n) WHERE { ?s a fb:Subaspect ; skos:broader/skos:prefLabel ?asp . FILTER(lang(?asp)='en') } GROUP BY ?asp ORDER BY DESC(?n)
