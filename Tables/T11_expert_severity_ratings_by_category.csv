@@ -1,0 +1,85 @@
+aspect_hu,aspect_en,subaspect_hu,subaspect_en,affected_courses,severity_sentiment,severity_llm,severity_expert_A,severity_expert_B,severity_expert_reference,reference_source,severity_combined_llm,severity_combined_expert_reference
+Interakció és bevonódás,Interaction and student engagement,Csoportmunka szervezése,Organization of group work,4,5.0,3.0,5,3,5,SENIOR_ADJUDICATED,3.4,5.0
+Interakció és bevonódás,Interaction and student engagement,Csoporton belüli hozzájárulás és munkamegosztás,Contribution and division of labour within groups,2,7.749999999999999,6.0,6,3,5,SENIOR_ADJUDICATED,6.35,5.55
+Interakció és bevonódás,Interaction and student engagement,Együttműködési önállóság,Autonomy in collaboration,1,8.2,5.0,7,2,5,SENIOR_ADJUDICATED,5.64,5.64
+Interakció és bevonódás,Interaction and student engagement,Figyelmi és élményszerű bevonódás,Attention and experiential engagement,11,7.0,6.0,8,5,6,SENIOR_ADJUDICATED,6.2,6.2
+Interakció és bevonódás,Interaction and student engagement,Hallgatók közötti kommunikáció,Communication among students,3,7.5,6.0,8,3,5,SENIOR_ADJUDICATED,6.3,5.5
+Interakció és bevonódás,Interaction and student engagement,Kérdésalapú bevonás,Question-based involvement,5,7.5,5.0,6,3,5,SENIOR_ADJUDICATED,5.5,5.5
+Interakció és bevonódás,Interaction and student engagement,Közös feldolgozás és produktummegosztás,Joint processing and sharing of work,8,7.0,5.0,4,2,4,SENIOR_ADJUDICATED,5.4,4.6
+Interakció és bevonódás,Interaction and student engagement,Oktató–hallgató párbeszéd és kapcsolódás,Instructor--student dialogue and connection,11,8.2,7.0,6,4,6,SENIOR_ADJUDICATED,7.24,6.44
+Interakció és bevonódás,Interaction and student engagement,Partneri részvétel és véleménybevonás,Partnership and inclusion of student views,2,8.5,6.0,7,6,7,SENIOR_ADJUDICATED,6.5,7.3
+Interakció és bevonódás,Interaction and student engagement,Részvétel inkluzivitása,Inclusiveness of participation,2,8.0,7.0,6,3,5,SENIOR_ADJUDICATED,7.2,5.6
+Interakció és bevonódás,Interaction and student engagement,Részvétel ösztönzése,Encouragement of participation,5,7.5,5.0,7,3,6,SENIOR_ADJUDICATED,5.5,6.3
+Interakció és bevonódás,Interaction and student engagement,Tanórai interaktivitás és hallgatói aktivitás,In-class interactivity and student activity,13,7.800000000000001,6.0,5,7,6,SENIOR_ADJUDICATED,6.36,6.36
+Közösségi beágyazottság,Sense of community and belonging,Közösségek közötti megbecsülés és státusz,Esteem and status between communities,1,9.0,5.0,6,3,6,SENIOR_ADJUDICATED,5.8,6.6
+Közösségi beágyazottság,Sense of community and belonging,Közösségi hagyományok és folytonosság,Community traditions and continuity,1,8.5,5.0,6,5,5,SENIOR_ADJUDICATED,5.7,5.7
+Közösségi beágyazottság,Sense of community and belonging,Társas komfort a csoportban,Social comfort in the group,1,8.5,5.0,6,1,4,SENIOR_ADJUDICATED,5.7,4.9
+Oktató jelenléte és támogatás,Instructor presence and support,Egyéni figyelem és motivációs támogatás,Individual attention and motivational support,6,6.75,6.0,6,3,5,SENIOR_ADJUDICATED,6.15,5.35
+Oktató jelenléte és támogatás,Instructor presence and support,"Elérhetőség, kapcsolattartás és konzultáció","Availability, communication and consultation",7,8.5,7.0,8,7,8,SENIOR_ADJUDICATED,7.3,8.1
+Oktató jelenléte és támogatás,Instructor presence and support,"Feladat-, felkészülés- és tanulástámogatás","Support for assignments, preparation and learning",18,9.0,8.0,7,8,7,SENIOR_ADJUDICATED,8.2,7.4
+Oktató jelenléte és támogatás,Instructor presence and support,Jelenlét és időbeli megbízhatóság,Presence and punctuality,15,7.800000000000001,8.0,9,9,9,AUTO_AGREED_AB,7.96,8.76
+Oktató jelenléte és támogatás,Instructor presence and support,Kérdések és megértési nehézségek kezelése,Handling of questions and comprehension difficulties,11,8.5,7.0,7,8,7,SENIOR_ADJUDICATED,7.3,7.3
+Oktató jelenléte és támogatás,Instructor presence and support,Oktatási nyelvi kompetencia,Language competence in teaching,13,6.25,7.0,8,7,7,SENIOR_ADJUDICATED,6.85,6.85
+Oktató jelenléte és támogatás,Instructor presence and support,"Oktatói elkötelezettség, felelősségvállalás és hitelesség","Instructor commitment, responsibility and credibility",22,8.5,7.0,7,8,7,SENIOR_ADJUDICATED,7.3,7.3
+Oktató jelenléte és támogatás,Instructor presence and support,"Problémák, hallgatói jelzések és igények kezelése","Handling of problems, student concerns and needs",3,8.8,7.0,8,6,7,SENIOR_ADJUDICATED,7.36,7.36
+Oktató jelenléte és támogatás,Instructor presence and support,Szaktudás és szakmai naprakészség,Subject expertise and currency,19,8.45,8.0,8,8,8,AUTO_AGREED_AB,8.09,8.09
+Oktató jelenléte és támogatás,Instructor presence and support,Tájékoztatás minősége,Quality of information provided,8,8.5,7.0,8,7,8,SENIOR_ADJUDICATED,7.3,8.1
+Oktató jelenléte és támogatás,Instructor presence and support,Válaszadás és utánkövetés,Responsiveness and follow-up,21,9.0,7.0,7,10,8,SENIOR_ADJUDICATED,7.4,8.2
+Oktató jelenléte és támogatás,Instructor presence and support,Órai felkészültség és oktatói gyakorlottság,Class preparation and teaching experience,19,8.55,7.0,8,5,6,SENIOR_ADJUDICATED,7.31,6.51
+Strukturáltság és kurzusdesign,Course structure and design,Elmélet–gyakorlat összehangolása,Coordination of theory and practice,15,7.199999999999999,7.0,7,4,6,SENIOR_ADJUDICATED,7.04,6.24
+Strukturáltság és kurzusdesign,Course structure and design,Előismereti illeszkedés,Fit with prior knowledge,7,8.5,8.0,9,3,8,SENIOR_ADJUDICATED,8.1,8.1
+Strukturáltság és kurzusdesign,Course structure and design,Feladat- és tananyagközzétételi rend,Schedule for releasing tasks and materials,14,8.0,7.0,7,6,7,SENIOR_ADJUDICATED,7.2,7.2
+Strukturáltság és kurzusdesign,Course structure and design,Haladási tempó és tanulási rugalmasság,Pace of progress and learning flexibility,40,7.5,7.0,7,6,7,SENIOR_ADJUDICATED,7.1,7.1
+Strukturáltság és kurzusdesign,Course structure and design,Helyszín- és gyakorlatszervezés,Organization of venues and practicals,3,7.5,7.0,9,2,6,SENIOR_ADJUDICATED,7.1,6.3
+Strukturáltság és kurzusdesign,Course structure and design,Moduláris tagolás,Modular organization,15,7.0,6.0,7,4,6,SENIOR_ADJUDICATED,6.2,6.2
+Strukturáltság és kurzusdesign,Course structure and design,"Szerkezeti koherencia, sorrend és progresszió","Structural coherence, sequence and progression",30,8.200000000000001,7.0,7,7,7,AUTO_AGREED_AB,7.24,7.24
+Strukturáltság és kurzusdesign,Course structure and design,Tantervi státusz és súlyozás,Curricular status and weighting,24,8.0,8.0,9,8,8,SENIOR_ADJUDICATED,8.0,8.0
+Strukturáltság és kurzusdesign,Course structure and design,"Tartalmi fókusz, terjedelem és témasúlyozás","Content focus, scope and topic weighting",47,8.0,7.0,7,5,5,SENIOR_ADJUDICATED,7.2,5.6
+Strukturáltság és kurzusdesign,Course structure and design,"Órablokkok, szünetrend és időgazdálkodás","Class blocks, breaks and time management",50,7.0,6.0,7,5,7,SENIOR_ADJUDICATED,6.2,7.0
+Strukturáltság és kurzusdesign,Course structure and design,"Órarendi és féléves ütemezés, folytonosság","Timetabling, term scheduling and continuity",43,8.0,7.0,8,5,7,SENIOR_ADJUDICATED,7.2,7.2
+Tanulást segítő digitális környezet,Digital learning environment,Belépés és hozzáférés-kezelés,Login and access management,1,7.0,2.0,8,2,7,SENIOR_ADJUDICATED,3.0,7.0
+Tanulást segítő digitális környezet,Digital learning environment,"Digitális funkciók, integráció és kihasználás","Digital features, integration and use",3,8.85,5.0,7,2,6,SENIOR_ADJUDICATED,5.77,6.57
+Tanulást segítő digitális környezet,Digital learning environment,Digitális tananyagok elérhetősége és teljessége,Availability and completeness of digital materials,24,8.0,6.0,8,6,7,SENIOR_ADJUDICATED,6.4,7.2
+Tanulást segítő digitális környezet,Digital learning environment,Felületi kezelhetőség és vizuális áttekinthetőség,Interface usability and visual clarity,13,7.800000000000001,6.0,7,4,7,SENIOR_ADJUDICATED,6.36,7.16
+Tanulást segítő digitális környezet,Digital learning environment,Kompatibilitás és konfiguráció,Compatibility and configuration,3,7.800000000000001,6.0,8,2,8,SENIOR_ADJUDICATED,6.36,7.96
+Tanulást segítő digitális környezet,Digital learning environment,Kurzusfelület szervezettsége és az anyagok megtalálhatósága,Organization of the course site and findability of materials,9,7.25,6.0,9,4,7,SENIOR_ADJUDICATED,6.25,7.05
+Tanulást segítő digitális környezet,Digital learning environment,Közzététel és online elérési információk időzítése,Timing of publication and online access information,13,8.5,7.0,8,7,8,SENIOR_ADJUDICATED,7.3,8.1
+Tanulást segítő digitális környezet,Digital learning environment,"Letöltés, offline használat és visszanézhetőség","Downloading, offline use and recordings",3,7.5,7.0,8,5,7,SENIOR_ADJUDICATED,7.1,7.1
+Tanulást segítő digitális környezet,Digital learning environment,Multimédiás technikai minőség,Technical quality of multimedia,2,9.0,7.0,8,4,7,SENIOR_ADJUDICATED,7.4,7.4
+Tanulást segítő digitális környezet,Digital learning environment,Platform- és eszközválasztás,Choice of platforms and tools,6,6.5,5.0,7,3,6,SENIOR_ADJUDICATED,5.3,6.1
+Tanulást segítő digitális környezet,Digital learning environment,Szoftverelérhetőség és licencelés,Software availability and licensing,2,8.75,7.0,9,7,7,SENIOR_ADJUDICATED,7.35,7.35
+Tanulást segítő digitális környezet,Digital learning environment,Technikai megbízhatóság,Technical reliability,8,9.0,8.0,8,10,8,SENIOR_ADJUDICATED,8.2,8.2
+Tartalom és módszertan,Course content and pedagogy,Elmélet–gyakorlat kapcsolata,Link between theory and practice,74,7.199999999999999,7.0,8,6,7,SENIOR_ADJUDICATED,7.04,7.04
+Tartalom és módszertan,Course content and pedagogy,Előismeretekhez és célcsoporthoz illeszkedés,Fit with prior knowledge and target group,43,7.5,7.0,9,7,8,SENIOR_ADJUDICATED,7.1,7.9
+Tartalom és módszertan,Course content and pedagogy,Feldolgozási tempó,Pace of coverage,41,7.800000000000001,7.0,8,4,7,SENIOR_ADJUDICATED,7.16,7.16
+Tartalom és módszertan,Course content and pedagogy,Magyarázat és tartalmi kifejtés követhetősége,Clarity of explanations and exposition,96,8.2,8.0,8,6,8,SENIOR_ADJUDICATED,8.04,8.04
+Tartalom és módszertan,Course content and pedagogy,Nyelvi hozzáférhetőség és előadásmód,Linguistic accessibility and delivery,55,8.0,8.0,7,3,7,SENIOR_ADJUDICATED,8.0,7.2
+Tartalom és módszertan,Course content and pedagogy,Példák szemléltető és szakmai minősége,Illustrative and professional quality of examples,22,7.0,6.0,8,5,7,SENIOR_ADJUDICATED,6.2,7.0
+Tartalom és módszertan,Course content and pedagogy,Szakmai mélység és nehézségi szint,Depth and difficulty level,89,7.05,7.0,8,6,7,SENIOR_ADJUDICATED,7.01,7.01
+Tartalom és módszertan,Course content and pedagogy,Tananyagok és források minősége,Quality of learning materials and resources,79,8.0,7.0,9,8,8,SENIOR_ADJUDICATED,7.2,8.0
+Tartalom és módszertan,Course content and pedagogy,Tartalmi pontosság és korszerűség,Accuracy and currency of content,20,8.5,8.0,8,9,8,SENIOR_ADJUDICATED,8.1,8.1
+Tartalom és módszertan,Course content and pedagogy,Tartalmi relevancia és szakmai alkalmazhatóság,Relevance and professional applicability of content,59,8.5,7.0,9,8,8,SENIOR_ADJUDICATED,7.3,8.1
+Tartalom és módszertan,Course content and pedagogy,Tartalmi érdekesség és változatosság,Interest and variety of content,40,7.4,6.0,6,7,6,SENIOR_ADJUDICATED,6.28,6.28
+Tartalom és módszertan,Course content and pedagogy,Tematikai lefedettség és arányok,Topic coverage and balance,50,8.0,7.0,8,5,7,SENIOR_ADJUDICATED,7.2,7.2
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,Feladatmennyiség és munkaterhelés arányossága,Proportionality of tasks and workload,49,8.0,7.0,8,6,8,SENIOR_ADJUDICATED,7.2,8.0
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,"Időkeretek, határidők és számonkérési időpontok","Time limits, deadlines and exam dates",25,8.35,8.0,8,4,7,SENIOR_ADJUDICATED,8.07,7.27
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,Javítási és pótlási lehetőségek,Opportunities for resits and corrections,8,8.5,8.0,6,3,6,SENIOR_ADJUDICATED,8.1,6.5
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,Követelmények és feladatkiírások egyértelműsége,Clarity of requirements and assignment briefs,76,8.2,8.0,8,5,7,SENIOR_ADJUDICATED,8.04,7.24
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,"Pontozási kritériumok, ponthatárok és jegyképzés","Scoring criteria, grade thresholds and grading",39,9.0,8.0,7,4,7,SENIOR_ADJUDICATED,8.2,7.4
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,"Részvétel, féléves munka és többletteljesítmény beszámítása","Credit for participation, term work and extra effort",27,8.5,7.0,7,3,6,SENIOR_ADJUDICATED,7.3,6.5
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,Segédeszköz-használat szabályai,Rules on permitted aids,6,7.0,7.0,6,3,6,SENIOR_ADJUDICATED,7.0,6.2
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,Számonkérések nehézsége és teljesíthetősége,Difficulty and attainability of assessments,40,8.0,8.0,8,6,8,SENIOR_ADJUDICATED,8.0,8.0
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,Tananyaghoz és tudáscélokhoz való illeszkedés,Alignment with course material and learning goals,38,9.0,8.0,8,5,7,SENIOR_ADJUDICATED,8.2,7.4
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,"Visszajelzés elérhetősége, minősége és időszerűsége","Availability, quality and timeliness of feedback",44,8.8,8.0,8,6,6,SENIOR_ADJUDICATED,8.16,6.56
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,"Értékelés következetessége, objektivitása és méltányossága","Consistency, objectivity and fairness of grading",49,9.0,8.0,8,7,8,SENIOR_ADJUDICATED,8.2,8.2
+Értékelési rendszer és visszacsatolás,Assessment system and feedback,"Értékelési formák, választhatóság és teljesítésszervezés","Assessment formats, options and organization",16,7.75,7.0,5,4,5,SENIOR_ADJUDICATED,7.15,5.55
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,Bánásmód méltányossága,Fairness of treatment,9,9.0,8.0,8,7,8,SENIOR_ADJUDICATED,8.2,8.2
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,Bánásmód tiszteletteljessége és kommunikációs hangneme,Respectful treatment and tone of communication,32,9.0,7.0,7,8,7,SENIOR_ADJUDICATED,7.4,7.4
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,"Hallgatói kérdések, kérések és megszólalások kezelése","Handling of student questions, requests and contributions",10,9.0,8.0,7,5,7,SENIOR_ADJUDICATED,8.2,7.4
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,Hatalmi pozíció és hallgatói autonómia kezelése,Use of power and respect for student autonomy,18,8.5,8.0,8,7,9,SENIOR_ADJUDICATED,8.1,8.9
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,Indulat- és konfliktuskezelés,Temper and conflict handling,8,9.5,9.0,7,9,9,SENIOR_ADJUDICATED,9.1,9.1
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,Interperszonális viszonyulás és érzelmi jelenlét,Interpersonal attitude and emotional presence,10,8.0,7.0,7,4,7,SENIOR_ADJUDICATED,7.2,7.2
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,Személyes minősítések módja,Personal remarks about students,24,9.0,8.0,8,9,10,SENIOR_ADJUDICATED,8.2,9.8
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,"Személyes, szakmai és testi határok kezelése","Respect for personal, professional and physical boundaries",4,9.5,9.0,9,9,9,AUTO_AGREED_AB,9.1,9.1
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,"Türelem, empátia és személyes odafigyelés mértéke","Patience, empathy and personal attention",8,8.5,7.0,5,4,5,SENIOR_ADJUDICATED,7.3,5.7
+Érzelmi és pszichológiai biztonság,Emotional and psychological safety,Érzelmi légkör és pszichológiai hatás,Emotional climate and psychological impact,26,8.8,8.0,7,8,8,SENIOR_ADJUDICATED,8.16,8.16
