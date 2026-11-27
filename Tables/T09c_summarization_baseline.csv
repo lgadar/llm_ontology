@@ -1,0 +1,4 @@
+run,n_items,mean_categories_per_item,top10R_covered_any,top10R_covered_primary
+0,10,4.6,8,6
+1,10,4.6,8,5
+2,10,4.3,6,6
