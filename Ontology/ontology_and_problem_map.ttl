@@ -1,0 +1,2031 @@
+# Knowledge representation for the revised manuscript IPM-D-26-04293: schema (fb:) and higher-education case (he:).
+# 8 aspects, 101 polarity-neutral sub-aspects, 84 problem categories with indicators (prevalence over |U| = 879 courses).
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fb: <https://w3id.org/feedback-problem-map/schema#> .
+@prefix he: <https://w3id.org/feedback-problem-map/he-case#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__ertekeles_kovetkezetessege_objektivitasa_es_meltanyossaga a fb:ProblemCategory ;
+    fb:affectedUnits 49 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__ertekeles_kovetkezetessege_objektivitasa_es_meltanyossaga ;
+    fb:conditionalPrevalence 0.09589 ;
+    fb:impactIndex 7.459737 ;
+    fb:opinionCount 106 ;
+    fb:potentialExposure 169 ;
+    fb:prevalence 0.055745 ;
+    fb:riskIndex 0.45711 ;
+    fb:severity 8.2 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__ertekelesi_formak_valaszthatosag_es_teljesitesszervezes a fb:ProblemCategory ;
+    fb:affectedUnits 16 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__ertekelesi_formak_valaszthatosag_es_teljesitesszervezes ;
+    fb:conditionalPrevalence 0.031311 ;
+    fb:impactIndex 5.206452 ;
+    fb:opinionCount 20 ;
+    fb:potentialExposure 60 ;
+    fb:prevalence 0.018203 ;
+    fb:riskIndex 0.130148 ;
+    fb:severity 7.15 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.75 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__feladatmennyiseg_es_munkaterheles_aranyossaga a fb:ProblemCategory ;
+    fb:affectedUnits 49 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__feladatmennyiseg_es_munkaterheles_aranyossaga ;
+    fb:conditionalPrevalence 0.09589 ;
+    fb:impactIndex 6.527305 ;
+    fb:opinionCount 89 ;
+    fb:potentialExposure 166 ;
+    fb:prevalence 0.055745 ;
+    fb:riskIndex 0.401365 ;
+    fb:severity 7.2 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__idokeretek_hataridok_es_szamonkeresi_idopontok a fb:ProblemCategory ;
+    fb:affectedUnits 25 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__idokeretek_hataridok_es_szamonkeresi_idopontok ;
+    fb:conditionalPrevalence 0.048924 ;
+    fb:impactIndex 6.463764 ;
+    fb:opinionCount 44 ;
+    fb:potentialExposure 91 ;
+    fb:prevalence 0.028441 ;
+    fb:riskIndex 0.229522 ;
+    fb:severity 8.07 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.35 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__javitasi_es_potlasi_lehetosegek a fb:ProblemCategory ;
+    fb:affectedUnits 8 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__javitasi_es_potlasi_lehetosegek ;
+    fb:conditionalPrevalence 0.015656 ;
+    fb:impactIndex 5.461741 ;
+    fb:opinionCount 13 ;
+    fb:potentialExposure 44 ;
+    fb:prevalence 0.009101 ;
+    fb:riskIndex 0.07372 ;
+    fb:severity 8.1 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__kovetelmenyek_es_feladatkiirasok_egyertelmusege a fb:ProblemCategory ;
+    fb:affectedUnits 76 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__kovetelmenyek_es_feladatkiirasok_egyertelmusege ;
+    fb:conditionalPrevalence 0.148728 ;
+    fb:impactIndex 7.817106 ;
+    fb:opinionCount 145 ;
+    fb:potentialExposure 241 ;
+    fb:prevalence 0.086462 ;
+    fb:riskIndex 0.695154 ;
+    fb:severity 8.04 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.2 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__pontozasi_kriteriumok_ponthatarok_es_jegykepzes a fb:ProblemCategory ;
+    fb:affectedUnits 39 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__pontozasi_kriteriumok_ponthatarok_es_jegykepzes ;
+    fb:conditionalPrevalence 0.076321 ;
+    fb:impactIndex 7.306701 ;
+    fb:opinionCount 60 ;
+    fb:potentialExposure 152 ;
+    fb:prevalence 0.044369 ;
+    fb:riskIndex 0.363823 ;
+    fb:severity 8.2 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__reszvetel_feleves_munka_es_tobbletteljesitmeny_beszamitasa a fb:ProblemCategory ;
+    fb:affectedUnits 27 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__reszvetel_feleves_munka_es_tobbletteljesitmeny_beszamitasa ;
+    fb:conditionalPrevalence 0.052838 ;
+    fb:impactIndex 5.874832 ;
+    fb:opinionCount 39 ;
+    fb:potentialExposure 93 ;
+    fb:prevalence 0.030717 ;
+    fb:riskIndex 0.224232 ;
+    fb:severity 7.3 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__segedeszkoz_hasznalat_szabalyai a fb:ProblemCategory ;
+    fb:affectedUnits 6 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__segedeszkoz_hasznalat_szabalyai ;
+    fb:conditionalPrevalence 0.011742 ;
+    fb:impactIndex 4.039835 ;
+    fb:opinionCount 11 ;
+    fb:potentialExposure 25 ;
+    fb:prevalence 0.006826 ;
+    fb:riskIndex 0.047782 ;
+    fb:severity 7.0 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.0 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__szamonkeresek_nehezsege_es_teljesithetosege a fb:ProblemCategory ;
+    fb:affectedUnits 40 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__szamonkeresek_nehezsege_es_teljesithetosege ;
+    fb:conditionalPrevalence 0.078278 ;
+    fb:impactIndex 7.128489 ;
+    fb:opinionCount 58 ;
+    fb:potentialExposure 152 ;
+    fb:prevalence 0.045506 ;
+    fb:riskIndex 0.36405 ;
+    fb:severity 8.0 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__tananyaghoz_es_tudascelokhoz_valo_illeszkedes a fb:ProblemCategory ;
+    fb:affectedUnits 38 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__tananyaghoz_es_tudascelokhoz_valo_illeszkedes ;
+    fb:conditionalPrevalence 0.074364 ;
+    fb:impactIndex 7.114102 ;
+    fb:opinionCount 51 ;
+    fb:potentialExposure 133 ;
+    fb:prevalence 0.043231 ;
+    fb:riskIndex 0.354494 ;
+    fb:severity 8.2 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_ertekelesi_rendszer_es_visszacsatolas__visszajelzes_elerhetosege_minosege_es_idoszerusege a fb:ProblemCategory ;
+    fb:affectedUnits 44 ;
+    fb:categoryAspect he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    fb:categorySubaspect he:sub_ertekelesi_rendszer_es_visszacsatolas__visszajelzes_elerhetosege_minosege_es_idoszerusege ;
+    fb:conditionalPrevalence 0.086106 ;
+    fb:impactIndex 7.035596 ;
+    fb:opinionCount 91 ;
+    fb:potentialExposure 129 ;
+    fb:prevalence 0.050057 ;
+    fb:riskIndex 0.408464 ;
+    fb:severity 8.16 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.8 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__banasmod_meltanyossaga a fb:ProblemCategory ;
+    fb:affectedUnits 9 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__banasmod_meltanyossaga ;
+    fb:conditionalPrevalence 0.017613 ;
+    fb:impactIndex 5.07867 ;
+    fb:opinionCount 15 ;
+    fb:potentialExposure 32 ;
+    fb:prevalence 0.010239 ;
+    fb:riskIndex 0.083959 ;
+    fb:severity 8.2 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__banasmod_tiszteletteljessege_es_kommunikacios_hangneme a fb:ProblemCategory ;
+    fb:affectedUnits 32 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__banasmod_tiszteletteljessege_es_kommunikacios_hangneme ;
+    fb:conditionalPrevalence 0.062622 ;
+    fb:impactIndex 5.996489 ;
+    fb:opinionCount 48 ;
+    fb:potentialExposure 96 ;
+    fb:prevalence 0.036405 ;
+    fb:riskIndex 0.269397 ;
+    fb:severity 7.4 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__erzelmi_legkor_es_pszichologiai_hatas a fb:ProblemCategory ;
+    fb:affectedUnits 26 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__erzelmi_legkor_es_pszichologiai_hatas ;
+    fb:conditionalPrevalence 0.050881 ;
+    fb:impactIndex 7.046672 ;
+    fb:opinionCount 43 ;
+    fb:potentialExposure 130 ;
+    fb:prevalence 0.029579 ;
+    fb:riskIndex 0.241365 ;
+    fb:severity 8.16 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.8 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__hallgatoi_kerdesek_keresek_es_megszolalasok_kezelese a fb:ProblemCategory ;
+    fb:affectedUnits 10 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__hallgatoi_kerdesek_keresek_es_megszolalasok_kezelese ;
+    fb:conditionalPrevalence 0.019569 ;
+    fb:impactIndex 5.164136 ;
+    fb:opinionCount 11 ;
+    fb:potentialExposure 34 ;
+    fb:prevalence 0.011377 ;
+    fb:riskIndex 0.093288 ;
+    fb:severity 8.2 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__hatalmi_pozicio_es_hallgatoi_autonomia_kezelese a fb:ProblemCategory ;
+    fb:affectedUnits 18 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__hatalmi_pozicio_es_hallgatoi_autonomia_kezelese ;
+    fb:conditionalPrevalence 0.035225 ;
+    fb:impactIndex 6.075031 ;
+    fb:opinionCount 19 ;
+    fb:potentialExposure 68 ;
+    fb:prevalence 0.020478 ;
+    fb:riskIndex 0.16587 ;
+    fb:severity 8.1 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__indulat_es_konfliktuskezeles a fb:ProblemCategory ;
+    fb:affectedUnits 8 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__indulat_es_konfliktuskezeles ;
+    fb:conditionalPrevalence 0.015656 ;
+    fb:impactIndex 4.828876 ;
+    fb:opinionCount 12 ;
+    fb:potentialExposure 19 ;
+    fb:prevalence 0.009101 ;
+    fb:riskIndex 0.082821 ;
+    fb:severity 9.1 ;
+    fb:severityLLM 9.0 ;
+    fb:severitySentiment 9.5 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__interperszonalis_viszonyulas_es_erzelmi_jelenlet a fb:ProblemCategory ;
+    fb:affectedUnits 10 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__interperszonalis_viszonyulas_es_erzelmi_jelenlet ;
+    fb:conditionalPrevalence 0.019569 ;
+    fb:impactIndex 4.497393 ;
+    fb:opinionCount 11 ;
+    fb:potentialExposure 33 ;
+    fb:prevalence 0.011377 ;
+    fb:riskIndex 0.081911 ;
+    fb:severity 7.2 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__szemelyes_minositesek_modja a fb:ProblemCategory ;
+    fb:affectedUnits 24 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__szemelyes_minositesek_modja ;
+    fb:conditionalPrevalence 0.046967 ;
+    fb:impactIndex 6.486722 ;
+    fb:opinionCount 36 ;
+    fb:potentialExposure 86 ;
+    fb:prevalence 0.027304 ;
+    fb:riskIndex 0.223891 ;
+    fb:severity 8.2 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__szemelyes_szakmai_es_testi_hatarok_kezelese a fb:ProblemCategory ;
+    fb:affectedUnits 4 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__szemelyes_szakmai_es_testi_hatarok_kezelese ;
+    fb:conditionalPrevalence 0.007828 ;
+    fb:impactIndex 4.134489 ;
+    fb:opinionCount 5 ;
+    fb:potentialExposure 12 ;
+    fb:prevalence 0.004551 ;
+    fb:riskIndex 0.041411 ;
+    fb:severity 9.1 ;
+    fb:severityLLM 9.0 ;
+    fb:severitySentiment 9.5 .
+
+he:cat_erzelmi_es_pszichologiai_biztonsag__turelem_empatia_es_szemelyes_odafigyeles_merteke a fb:ProblemCategory ;
+    fb:affectedUnits 8 ;
+    fb:categoryAspect he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    fb:categorySubaspect he:sub_erzelmi_es_pszichologiai_biztonsag__turelem_empatia_es_szemelyes_odafigyeles_merteke ;
+    fb:conditionalPrevalence 0.015656 ;
+    fb:impactIndex 4.559857 ;
+    fb:opinionCount 11 ;
+    fb:potentialExposure 33 ;
+    fb:prevalence 0.009101 ;
+    fb:riskIndex 0.066439 ;
+    fb:severity 7.3 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_interakcio_es_bevonodas__csoportmunka_szervezese a fb:ProblemCategory ;
+    fb:affectedUnits 4 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__csoportmunka_szervezese ;
+    fb:conditionalPrevalence 0.007828 ;
+    fb:impactIndex 1.386744 ;
+    fb:opinionCount 5 ;
+    fb:potentialExposure 9 ;
+    fb:prevalence 0.004551 ;
+    fb:riskIndex 0.015472 ;
+    fb:severity 3.4 ;
+    fb:severityLLM 3.0 ;
+    fb:severitySentiment 5.0 .
+
+he:cat_interakcio_es_bevonodas__csoporton_beluli_hozzajarulas_es_munkamegosztas a fb:ProblemCategory ;
+    fb:affectedUnits 2 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__csoporton_beluli_hozzajarulas_es_munkamegosztas ;
+    fb:conditionalPrevalence 0.003914 ;
+    fb:impactIndex 1.235719 ;
+    fb:opinionCount 2 ;
+    fb:potentialExposure 2 ;
+    fb:prevalence 0.002275 ;
+    fb:riskIndex 0.014448 ;
+    fb:severity 6.35 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.749999999999999 .
+
+he:cat_interakcio_es_bevonodas__egyuttmukodesi_onallosag a fb:ProblemCategory ;
+    fb:affectedUnits 1 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__egyuttmukodesi_onallosag ;
+    fb:conditionalPrevalence 0.001957 ;
+    fb:impactIndex 1.097552 ;
+    fb:opinionCount 1 ;
+    fb:potentialExposure 2 ;
+    fb:prevalence 0.001138 ;
+    fb:riskIndex 0.006416 ;
+    fb:severity 5.64 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 8.2 .
+
+he:cat_interakcio_es_bevonodas__figyelmi_es_elmenyszeru_bevonodas a fb:ProblemCategory ;
+    fb:affectedUnits 11 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__figyelmi_es_elmenyszeru_bevonodas ;
+    fb:conditionalPrevalence 0.021526 ;
+    fb:impactIndex 3.698066 ;
+    fb:opinionCount 12 ;
+    fb:potentialExposure 28 ;
+    fb:prevalence 0.012514 ;
+    fb:riskIndex 0.077588 ;
+    fb:severity 6.2 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.0 .
+
+he:cat_interakcio_es_bevonodas__hallgatok_kozotti_kommunikacio a fb:ProblemCategory ;
+    fb:affectedUnits 3 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__hallgatok_kozotti_kommunikacio ;
+    fb:conditionalPrevalence 0.005871 ;
+    fb:impactIndex 1.999502 ;
+    fb:opinionCount 3 ;
+    fb:potentialExposure 5 ;
+    fb:prevalence 0.003413 ;
+    fb:riskIndex 0.021502 ;
+    fb:severity 6.3 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.5 .
+
+he:cat_interakcio_es_bevonodas__kerdesalapu_bevonas a fb:ProblemCategory ;
+    fb:affectedUnits 5 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__kerdesalapu_bevonas ;
+    fb:conditionalPrevalence 0.009785 ;
+    fb:impactIndex 2.336117 ;
+    fb:opinionCount 5 ;
+    fb:potentialExposure 10 ;
+    fb:prevalence 0.005688 ;
+    fb:riskIndex 0.031286 ;
+    fb:severity 5.5 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 7.5 .
+
+he:cat_interakcio_es_bevonodas__kozos_feldolgozas_es_produktummegosztas a fb:ProblemCategory ;
+    fb:affectedUnits 8 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__kozos_feldolgozas_es_produktummegosztas ;
+    fb:conditionalPrevalence 0.015656 ;
+    fb:impactIndex 3.315056 ;
+    fb:opinionCount 9 ;
+    fb:potentialExposure 31 ;
+    fb:prevalence 0.009101 ;
+    fb:riskIndex 0.049147 ;
+    fb:severity 5.4 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 7.0 .
+
+he:cat_interakcio_es_bevonodas__oktato_hallgato_parbeszed_es_kapcsolodas a fb:ProblemCategory ;
+    fb:affectedUnits 11 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__oktato_hallgato_parbeszed_es_kapcsolodas ;
+    fb:conditionalPrevalence 0.021526 ;
+    fb:impactIndex 4.522379 ;
+    fb:opinionCount 15 ;
+    fb:potentialExposure 33 ;
+    fb:prevalence 0.012514 ;
+    fb:riskIndex 0.090603 ;
+    fb:severity 7.24 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.2 .
+
+he:cat_interakcio_es_bevonodas__partneri_reszvetel_es_velemenybevonas a fb:ProblemCategory ;
+    fb:affectedUnits 2 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__partneri_reszvetel_es_velemenybevonas ;
+    fb:conditionalPrevalence 0.003914 ;
+    fb:impactIndex 1.853059 ;
+    fb:opinionCount 2 ;
+    fb:potentialExposure 4 ;
+    fb:prevalence 0.002275 ;
+    fb:riskIndex 0.01479 ;
+    fb:severity 6.5 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_interakcio_es_bevonodas__reszvetel_inkluzivitasa a fb:ProblemCategory ;
+    fb:affectedUnits 2 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__reszvetel_inkluzivitasa ;
+    fb:conditionalPrevalence 0.003914 ;
+    fb:impactIndex 3.820649 ;
+    fb:opinionCount 4 ;
+    fb:potentialExposure 19 ;
+    fb:prevalence 0.002275 ;
+    fb:riskIndex 0.016382 ;
+    fb:severity 7.2 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_interakcio_es_bevonodas__reszvetel_osztonzese a fb:ProblemCategory ;
+    fb:affectedUnits 5 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__reszvetel_osztonzese ;
+    fb:conditionalPrevalence 0.009785 ;
+    fb:impactIndex 2.76022 ;
+    fb:opinionCount 5 ;
+    fb:potentialExposure 16 ;
+    fb:prevalence 0.005688 ;
+    fb:riskIndex 0.031286 ;
+    fb:severity 5.5 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 7.5 .
+
+he:cat_interakcio_es_bevonodas__tanorai_interaktivitas_es_hallgatoi_aktivitas a fb:ProblemCategory ;
+    fb:affectedUnits 13 ;
+    fb:categoryAspect he:aspect_interakcio_es_bevonodas ;
+    fb:categorySubaspect he:sub_interakcio_es_bevonodas__tanorai_interaktivitas_es_hallgatoi_aktivitas ;
+    fb:conditionalPrevalence 0.02544 ;
+    fb:impactIndex 4.210752 ;
+    fb:opinionCount 17 ;
+    fb:potentialExposure 41 ;
+    fb:prevalence 0.01479 ;
+    fb:riskIndex 0.094061 ;
+    fb:severity 6.36 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.800000000000001 .
+
+he:cat_kozossegi_beagyazottsag__kozossegek_kozotti_megbecsules_es_statusz a fb:ProblemCategory ;
+    fb:affectedUnits 1 ;
+    fb:categoryAspect he:aspect_kozossegi_beagyazottsag ;
+    fb:categorySubaspect he:sub_kozossegi_beagyazottsag__kozossegek_kozotti_megbecsules_es_statusz ;
+    fb:conditionalPrevalence 0.001957 ;
+    fb:impactIndex 1.424246 ;
+    fb:opinionCount 1 ;
+    fb:potentialExposure 3 ;
+    fb:prevalence 0.001138 ;
+    fb:riskIndex 0.006598 ;
+    fb:severity 5.8 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_kozossegi_beagyazottsag__kozossegi_hagyomanyok_es_folytonossag a fb:ProblemCategory ;
+    fb:affectedUnits 1 ;
+    fb:categoryAspect he:aspect_kozossegi_beagyazottsag ;
+    fb:categorySubaspect he:sub_kozossegi_beagyazottsag__kozossegi_hagyomanyok_es_folytonossag ;
+    fb:conditionalPrevalence 0.001957 ;
+    fb:impactIndex 1.39969 ;
+    fb:opinionCount 1 ;
+    fb:potentialExposure 3 ;
+    fb:prevalence 0.001138 ;
+    fb:riskIndex 0.006485 ;
+    fb:severity 5.7 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_kozossegi_beagyazottsag__tarsas_komfort_a_csoportban a fb:ProblemCategory ;
+    fb:affectedUnits 1 ;
+    fb:categoryAspect he:aspect_kozossegi_beagyazottsag ;
+    fb:categorySubaspect he:sub_kozossegi_beagyazottsag__tarsas_komfort_a_csoportban ;
+    fb:conditionalPrevalence 0.001957 ;
+    fb:impactIndex 2.099536 ;
+    fb:opinionCount 1 ;
+    fb:potentialExposure 7 ;
+    fb:prevalence 0.001138 ;
+    fb:riskIndex 0.006485 ;
+    fb:severity 5.7 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_oktato_jelenlete_es_tamogatas__egyeni_figyelem_es_motivacios_tamogatas a fb:ProblemCategory ;
+    fb:affectedUnits 6 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__egyeni_figyelem_es_motivacios_tamogatas ;
+    fb:conditionalPrevalence 0.011742 ;
+    fb:impactIndex 3.415724 ;
+    fb:opinionCount 6 ;
+    fb:potentialExposure 22 ;
+    fb:prevalence 0.006826 ;
+    fb:riskIndex 0.04198 ;
+    fb:severity 6.15 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 6.75 .
+
+he:cat_oktato_jelenlete_es_tamogatas__elerhetoseg_kapcsolattartas_es_konzultacio a fb:ProblemCategory ;
+    fb:affectedUnits 7 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__elerhetoseg_kapcsolattartas_es_konzultacio ;
+    fb:conditionalPrevalence 0.013699 ;
+    fb:impactIndex 4.481465 ;
+    fb:opinionCount 10 ;
+    fb:potentialExposure 31 ;
+    fb:prevalence 0.007964 ;
+    fb:riskIndex 0.058134 ;
+    fb:severity 7.3 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_oktato_jelenlete_es_tamogatas__feladat_felkeszules_es_tanulastamogatas a fb:ProblemCategory ;
+    fb:affectedUnits 18 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__feladat_felkeszules_es_tanulastamogatas ;
+    fb:conditionalPrevalence 0.035225 ;
+    fb:impactIndex 6.328111 ;
+    fb:opinionCount 25 ;
+    fb:potentialExposure 77 ;
+    fb:prevalence 0.020478 ;
+    fb:riskIndex 0.167918 ;
+    fb:severity 8.2 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_oktato_jelenlete_es_tamogatas__jelenlet_es_idobeli_megbizhatosag a fb:ProblemCategory ;
+    fb:affectedUnits 15 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__jelenlet_es_idobeli_megbizhatosag ;
+    fb:conditionalPrevalence 0.029354 ;
+    fb:impactIndex 5.624411 ;
+    fb:opinionCount 21 ;
+    fb:potentialExposure 53 ;
+    fb:prevalence 0.017065 ;
+    fb:riskIndex 0.135836 ;
+    fb:severity 7.96 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 7.800000000000001 .
+
+he:cat_oktato_jelenlete_es_tamogatas__kerdesek_es_megertesi_nehezsegek_kezelese a fb:ProblemCategory ;
+    fb:affectedUnits 11 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__kerdesek_es_megertesi_nehezsegek_kezelese ;
+    fb:conditionalPrevalence 0.021526 ;
+    fb:impactIndex 4.559857 ;
+    fb:opinionCount 11 ;
+    fb:potentialExposure 33 ;
+    fb:prevalence 0.012514 ;
+    fb:riskIndex 0.091354 ;
+    fb:severity 7.3 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_oktato_jelenlete_es_tamogatas__oktatasi_nyelvi_kompetencia a fb:ProblemCategory ;
+    fb:affectedUnits 13 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__oktatasi_nyelvi_kompetencia ;
+    fb:conditionalPrevalence 0.02544 ;
+    fb:impactIndex 4.475965 ;
+    fb:opinionCount 14 ;
+    fb:potentialExposure 39 ;
+    fb:prevalence 0.01479 ;
+    fb:riskIndex 0.101308 ;
+    fb:severity 6.85 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 6.25 .
+
+he:cat_oktato_jelenlete_es_tamogatas__oktatoi_elkotelezettseg_felelossegvallalas_es_hitelesseg a fb:ProblemCategory ;
+    fb:affectedUnits 22 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__oktatoi_elkotelezettseg_felelossegvallalas_es_hitelesseg ;
+    fb:conditionalPrevalence 0.043053 ;
+    fb:impactIndex 5.582846 ;
+    fb:opinionCount 29 ;
+    fb:potentialExposure 74 ;
+    fb:prevalence 0.025028 ;
+    fb:riskIndex 0.182708 ;
+    fb:severity 7.3 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_oktato_jelenlete_es_tamogatas__orai_felkeszultseg_es_oktatoi_gyakorlottsag a fb:ProblemCategory ;
+    fb:affectedUnits 19 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__orai_felkeszultseg_es_oktatoi_gyakorlottsag ;
+    fb:conditionalPrevalence 0.037182 ;
+    fb:impactIndex 5.624571 ;
+    fb:opinionCount 28 ;
+    fb:potentialExposure 76 ;
+    fb:prevalence 0.021615 ;
+    fb:riskIndex 0.158009 ;
+    fb:severity 7.31 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.55 .
+
+he:cat_oktato_jelenlete_es_tamogatas__problemak_hallgatoi_jelzesek_es_igenyek_kezelese a fb:ProblemCategory ;
+    fb:affectedUnits 3 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__problemak_hallgatoi_jelzesek_es_igenyek_kezelese ;
+    fb:conditionalPrevalence 0.005871 ;
+    fb:impactIndex 2.864534 ;
+    fb:opinionCount 3 ;
+    fb:potentialExposure 8 ;
+    fb:prevalence 0.003413 ;
+    fb:riskIndex 0.025119 ;
+    fb:severity 7.36 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.8 .
+
+he:cat_oktato_jelenlete_es_tamogatas__szaktudas_es_szakmai_naprakeszseg a fb:ProblemCategory ;
+    fb:affectedUnits 19 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__szaktudas_es_szakmai_naprakeszseg ;
+    fb:conditionalPrevalence 0.037182 ;
+    fb:impactIndex 6.067531 ;
+    fb:opinionCount 20 ;
+    fb:potentialExposure 68 ;
+    fb:prevalence 0.021615 ;
+    fb:riskIndex 0.174869 ;
+    fb:severity 8.09 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.45 .
+
+he:cat_oktato_jelenlete_es_tamogatas__tajekoztatas_minosege a fb:ProblemCategory ;
+    fb:affectedUnits 8 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__tajekoztatas_minosege ;
+    fb:conditionalPrevalence 0.015656 ;
+    fb:impactIndex 4.481465 ;
+    fb:opinionCount 8 ;
+    fb:potentialExposure 31 ;
+    fb:prevalence 0.009101 ;
+    fb:riskIndex 0.066439 ;
+    fb:severity 7.3 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_oktato_jelenlete_es_tamogatas__valaszadas_es_utankovetes a fb:ProblemCategory ;
+    fb:affectedUnits 21 ;
+    fb:categoryAspect he:aspect_oktato_jelenlete_es_tamogatas ;
+    fb:categorySubaspect he:sub_oktato_jelenlete_es_tamogatas__valaszadas_es_utankovetes ;
+    fb:conditionalPrevalence 0.041096 ;
+    fb:impactIndex 5.807874 ;
+    fb:opinionCount 37 ;
+    fb:potentialExposure 83 ;
+    fb:prevalence 0.023891 ;
+    fb:riskIndex 0.176792 ;
+    fb:severity 7.4 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_strukturaltsag_es_kurzusdesign__elmelet_gyakorlat_osszehangolasa a fb:ProblemCategory ;
+    fb:affectedUnits 15 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__elmelet_gyakorlat_osszehangolasa ;
+    fb:conditionalPrevalence 0.029354 ;
+    fb:impactIndex 4.536152 ;
+    fb:opinionCount 17 ;
+    fb:potentialExposure 37 ;
+    fb:prevalence 0.017065 ;
+    fb:riskIndex 0.120137 ;
+    fb:severity 7.04 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.199999999999999 .
+
+he:cat_strukturaltsag_es_kurzusdesign__eloismereti_illeszkedes a fb:ProblemCategory ;
+    fb:affectedUnits 7 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__eloismereti_illeszkedes ;
+    fb:conditionalPrevalence 0.013699 ;
+    fb:impactIndex 4.780996 ;
+    fb:opinionCount 11 ;
+    fb:potentialExposure 27 ;
+    fb:prevalence 0.007964 ;
+    fb:riskIndex 0.064505 ;
+    fb:severity 8.1 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_strukturaltsag_es_kurzusdesign__feladat_es_tananyagkozzeteteli_rend a fb:ProblemCategory ;
+    fb:affectedUnits 14 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__feladat_es_tananyagkozzeteteli_rend ;
+    fb:conditionalPrevalence 0.027397 ;
+    fb:impactIndex 5.418378 ;
+    fb:opinionCount 21 ;
+    fb:potentialExposure 69 ;
+    fb:prevalence 0.015927 ;
+    fb:riskIndex 0.114676 ;
+    fb:severity 7.2 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_strukturaltsag_es_kurzusdesign__haladasi_tempo_es_tanulasi_rugalmassag a fb:ProblemCategory ;
+    fb:affectedUnits 40 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__haladasi_tempo_es_tanulasi_rugalmassag ;
+    fb:conditionalPrevalence 0.078278 ;
+    fb:impactIndex 6.111946 ;
+    fb:opinionCount 55 ;
+    fb:potentialExposure 128 ;
+    fb:prevalence 0.045506 ;
+    fb:riskIndex 0.323094 ;
+    fb:severity 7.1 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.5 .
+
+he:cat_strukturaltsag_es_kurzusdesign__helyszin_es_gyakorlatszervezes a fb:ProblemCategory ;
+    fb:affectedUnits 3 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__helyszin_es_gyakorlatszervezes ;
+    fb:conditionalPrevalence 0.005871 ;
+    fb:impactIndex 3.015715 ;
+    fb:opinionCount 7 ;
+    fb:potentialExposure 10 ;
+    fb:prevalence 0.003413 ;
+    fb:riskIndex 0.024232 ;
+    fb:severity 7.1 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.5 .
+
+he:cat_strukturaltsag_es_kurzusdesign__modularis_tagolas a fb:ProblemCategory ;
+    fb:affectedUnits 15 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__modularis_tagolas ;
+    fb:conditionalPrevalence 0.029354 ;
+    fb:impactIndex 4.180592 ;
+    fb:opinionCount 17 ;
+    fb:potentialExposure 44 ;
+    fb:prevalence 0.017065 ;
+    fb:riskIndex 0.105802 ;
+    fb:severity 6.2 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.0 .
+
+he:cat_strukturaltsag_es_kurzusdesign__orablokkok_szunetrend_es_idogazdalkodas a fb:ProblemCategory ;
+    fb:affectedUnits 50 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__orablokkok_szunetrend_es_idogazdalkodas ;
+    fb:conditionalPrevalence 0.097847 ;
+    fb:impactIndex 5.434877 ;
+    fb:opinionCount 71 ;
+    fb:potentialExposure 140 ;
+    fb:prevalence 0.056883 ;
+    fb:riskIndex 0.352673 ;
+    fb:severity 6.2 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.0 .
+
+he:cat_strukturaltsag_es_kurzusdesign__orarendi_es_feleves_utemezes_folytonossag a fb:ProblemCategory ;
+    fb:affectedUnits 43 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__orarendi_es_feleves_utemezes_folytonossag ;
+    fb:conditionalPrevalence 0.084149 ;
+    fb:impactIndex 6.095122 ;
+    fb:opinionCount 68 ;
+    fb:potentialExposure 118 ;
+    fb:prevalence 0.048919 ;
+    fb:riskIndex 0.352218 ;
+    fb:severity 7.2 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_strukturaltsag_es_kurzusdesign__szerkezeti_koherencia_sorrend_es_progresszio a fb:ProblemCategory ;
+    fb:affectedUnits 30 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__szerkezeti_koherencia_sorrend_es_progresszio ;
+    fb:conditionalPrevalence 0.058708 ;
+    fb:impactIndex 6.039734 ;
+    fb:opinionCount 44 ;
+    fb:potentialExposure 110 ;
+    fb:prevalence 0.03413 ;
+    fb:riskIndex 0.247099 ;
+    fb:severity 7.24 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.200000000000001 .
+
+he:cat_strukturaltsag_es_kurzusdesign__tantervi_statusz_es_sulyozas a fb:ProblemCategory ;
+    fb:affectedUnits 24 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__tantervi_statusz_es_sulyozas ;
+    fb:conditionalPrevalence 0.046967 ;
+    fb:impactIndex 5.937039 ;
+    fb:opinionCount 30 ;
+    fb:potentialExposure 65 ;
+    fb:prevalence 0.027304 ;
+    fb:riskIndex 0.21843 ;
+    fb:severity 8.0 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_strukturaltsag_es_kurzusdesign__tartalmi_fokusz_terjedelem_es_temasulyozas a fb:ProblemCategory ;
+    fb:affectedUnits 47 ;
+    fb:categoryAspect he:aspect_strukturaltsag_es_kurzusdesign ;
+    fb:categorySubaspect he:sub_strukturaltsag_es_kurzusdesign__tartalmi_fokusz_terjedelem_es_temasulyozas ;
+    fb:conditionalPrevalence 0.091977 ;
+    fb:impactIndex 6.073505 ;
+    fb:opinionCount 61 ;
+    fb:potentialExposure 116 ;
+    fb:prevalence 0.05347 ;
+    fb:riskIndex 0.384983 ;
+    fb:severity 7.2 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__belepes_es_hozzaferes_kezeles a fb:ProblemCategory ;
+    fb:affectedUnits 1 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__belepes_es_hozzaferes_kezeles ;
+    fb:conditionalPrevalence 0.001957 ;
+    fb:impactIndex 0.583804 ;
+    fb:opinionCount 1 ;
+    fb:potentialExposure 2 ;
+    fb:prevalence 0.001138 ;
+    fb:riskIndex 0.003413 ;
+    fb:severity 3.0 ;
+    fb:severityLLM 2.0 ;
+    fb:severitySentiment 7.0 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__digitalis_funkciok_integracio_es_kihasznalas a fb:ProblemCategory ;
+    fb:affectedUnits 3 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__digitalis_funkciok_integracio_es_kihasznalas ;
+    fb:conditionalPrevalence 0.005871 ;
+    fb:impactIndex 2.621539 ;
+    fb:opinionCount 6 ;
+    fb:potentialExposure 12 ;
+    fb:prevalence 0.003413 ;
+    fb:riskIndex 0.019693 ;
+    fb:severity 5.77 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 8.85 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__digitalis_tananyagok_elerhetosege_es_teljessege a fb:ProblemCategory ;
+    fb:affectedUnits 24 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__digitalis_tananyagok_elerhetosege_es_teljessege ;
+    fb:conditionalPrevalence 0.046967 ;
+    fb:impactIndex 5.062808 ;
+    fb:opinionCount 31 ;
+    fb:potentialExposure 86 ;
+    fb:prevalence 0.027304 ;
+    fb:riskIndex 0.174744 ;
+    fb:severity 6.4 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__feluleti_kezelhetoseg_es_vizualis_attekinthetoseg a fb:ProblemCategory ;
+    fb:affectedUnits 13 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__feluleti_kezelhetoseg_es_vizualis_attekinthetoseg ;
+    fb:conditionalPrevalence 0.02544 ;
+    fb:impactIndex 4.534847 ;
+    fb:opinionCount 20 ;
+    fb:potentialExposure 55 ;
+    fb:prevalence 0.01479 ;
+    fb:riskIndex 0.094061 ;
+    fb:severity 6.36 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.800000000000001 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__kompatibilitas_es_konfiguracio a fb:ProblemCategory ;
+    fb:affectedUnits 3 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__kompatibilitas_es_konfiguracio ;
+    fb:conditionalPrevalence 0.005871 ;
+    fb:impactIndex 2.475331 ;
+    fb:opinionCount 3 ;
+    fb:potentialExposure 8 ;
+    fb:prevalence 0.003413 ;
+    fb:riskIndex 0.021706 ;
+    fb:severity 6.36 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.800000000000001 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__kozzetetel_es_online_eleresi_informaciok_idozitese a fb:ProblemCategory ;
+    fb:affectedUnits 13 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__kozzetetel_es_online_eleresi_informaciok_idozitese ;
+    fb:conditionalPrevalence 0.02544 ;
+    fb:impactIndex 4.89325 ;
+    fb:opinionCount 17 ;
+    fb:potentialExposure 43 ;
+    fb:prevalence 0.01479 ;
+    fb:riskIndex 0.107964 ;
+    fb:severity 7.3 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__kurzusfelulet_szervezettsege_es_az_anyagok_megtalalhatosaga a fb:ProblemCategory ;
+    fb:affectedUnits 9 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__kurzusfelulet_szervezettsege_es_az_anyagok_megtalalhatosaga ;
+    fb:conditionalPrevalence 0.017613 ;
+    fb:impactIndex 3.903987 ;
+    fb:opinionCount 14 ;
+    fb:potentialExposure 33 ;
+    fb:prevalence 0.010239 ;
+    fb:riskIndex 0.063993 ;
+    fb:severity 6.25 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.25 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__letoltes_offline_hasznalat_es_visszanezhetoseg a fb:ProblemCategory ;
+    fb:affectedUnits 3 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__letoltes_offline_hasznalat_es_visszanezhetoseg ;
+    fb:conditionalPrevalence 0.005871 ;
+    fb:impactIndex 4.190749 ;
+    fb:opinionCount 3 ;
+    fb:potentialExposure 27 ;
+    fb:prevalence 0.003413 ;
+    fb:riskIndex 0.024232 ;
+    fb:severity 7.1 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.5 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__multimedias_technikai_minoseg a fb:ProblemCategory ;
+    fb:affectedUnits 2 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__multimedias_technikai_minoseg ;
+    fb:conditionalPrevalence 0.003914 ;
+    fb:impactIndex 3.859544 ;
+    fb:opinionCount 7 ;
+    fb:potentialExposure 18 ;
+    fb:prevalence 0.002275 ;
+    fb:riskIndex 0.016837 ;
+    fb:severity 7.4 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__platform_es_eszkozvalasztas a fb:ProblemCategory ;
+    fb:affectedUnits 6 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__platform_es_eszkozvalasztas ;
+    fb:conditionalPrevalence 0.011742 ;
+    fb:impactIndex 2.713509 ;
+    fb:opinionCount 6 ;
+    fb:potentialExposure 17 ;
+    fb:prevalence 0.006826 ;
+    fb:riskIndex 0.036177 ;
+    fb:severity 5.3 ;
+    fb:severityLLM 5.0 ;
+    fb:severitySentiment 6.5 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__szoftverelerhetoseg_es_licenceles a fb:ProblemCategory ;
+    fb:affectedUnits 2 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__szoftverelerhetoseg_es_licenceles ;
+    fb:conditionalPrevalence 0.003914 ;
+    fb:impactIndex 2.707296 ;
+    fb:opinionCount 4 ;
+    fb:potentialExposure 7 ;
+    fb:prevalence 0.002275 ;
+    fb:riskIndex 0.016724 ;
+    fb:severity 7.35 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.75 .
+
+he:cat_tanulast_segito_digitalis_kornyezet__technikai_megbizhatosag a fb:ProblemCategory ;
+    fb:affectedUnits 8 ;
+    fb:categoryAspect he:aspect_tanulast_segito_digitalis_kornyezet ;
+    fb:categorySubaspect he:sub_tanulast_segito_digitalis_kornyezet__technikai_megbizhatosag ;
+    fb:conditionalPrevalence 0.015656 ;
+    fb:impactIndex 5.463135 ;
+    fb:opinionCount 10 ;
+    fb:potentialExposure 42 ;
+    fb:prevalence 0.009101 ;
+    fb:riskIndex 0.07463 ;
+    fb:severity 8.2 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 9.0 .
+
+he:cat_tartalom_es_modszertan__elmelet_gyakorlat_kapcsolata a fb:ProblemCategory ;
+    fb:affectedUnits 74 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__elmelet_gyakorlat_kapcsolata ;
+    fb:conditionalPrevalence 0.144814 ;
+    fb:impactIndex 6.725976 ;
+    fb:opinionCount 108 ;
+    fb:potentialExposure 219 ;
+    fb:prevalence 0.084187 ;
+    fb:riskIndex 0.592673 ;
+    fb:severity 7.04 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.199999999999999 .
+
+he:cat_tartalom_es_modszertan__eloismeretekhez_es_celcsoporthoz_illeszkedes a fb:ProblemCategory ;
+    fb:affectedUnits 43 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__eloismeretekhez_es_celcsoporthoz_illeszkedes ;
+    fb:conditionalPrevalence 0.084149 ;
+    fb:impactIndex 6.516873 ;
+    fb:opinionCount 76 ;
+    fb:potentialExposure 177 ;
+    fb:prevalence 0.048919 ;
+    fb:riskIndex 0.347327 ;
+    fb:severity 7.1 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.5 .
+
+he:cat_tartalom_es_modszertan__feldolgozasi_tempo a fb:ProblemCategory ;
+    fb:affectedUnits 41 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__feldolgozasi_tempo ;
+    fb:conditionalPrevalence 0.080235 ;
+    fb:impactIndex 6.211826 ;
+    fb:opinionCount 58 ;
+    fb:potentialExposure 133 ;
+    fb:prevalence 0.046644 ;
+    fb:riskIndex 0.33397 ;
+    fb:severity 7.16 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.800000000000001 .
+
+he:cat_tartalom_es_modszertan__magyarazat_es_tartalmi_kifejtes_kovethetosege a fb:ProblemCategory ;
+    fb:affectedUnits 96 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__magyarazat_es_tartalmi_kifejtes_kovethetosege ;
+    fb:conditionalPrevalence 0.187867 ;
+    fb:impactIndex 8.04 ;
+    fb:opinionCount 185 ;
+    fb:potentialExposure 282 ;
+    fb:prevalence 0.109215 ;
+    fb:riskIndex 0.878089 ;
+    fb:severity 8.04 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.2 .
+
+he:cat_tartalom_es_modszertan__nyelvi_hozzaferhetoseg_es_eloadasmod a fb:ProblemCategory ;
+    fb:affectedUnits 55 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__nyelvi_hozzaferhetoseg_es_eloadasmod ;
+    fb:conditionalPrevalence 0.107632 ;
+    fb:impactIndex 7.382213 ;
+    fb:opinionCount 93 ;
+    fb:potentialExposure 182 ;
+    fb:prevalence 0.062571 ;
+    fb:riskIndex 0.500569 ;
+    fb:severity 8.0 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_tartalom_es_modszertan__peldak_szemlelteto_es_szakmai_minosege a fb:ProblemCategory ;
+    fb:affectedUnits 22 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__peldak_szemlelteto_es_szakmai_minosege ;
+    fb:conditionalPrevalence 0.043053 ;
+    fb:impactIndex 4.826117 ;
+    fb:opinionCount 28 ;
+    fb:potentialExposure 80 ;
+    fb:prevalence 0.025028 ;
+    fb:riskIndex 0.155176 ;
+    fb:severity 6.2 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.0 .
+
+he:cat_tartalom_es_modszertan__szakmai_melyseg_es_nehezsegi_szint a fb:ProblemCategory ;
+    fb:affectedUnits 89 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__szakmai_melyseg_es_nehezsegi_szint ;
+    fb:conditionalPrevalence 0.174168 ;
+    fb:impactIndex 6.885495 ;
+    fb:opinionCount 120 ;
+    fb:potentialExposure 255 ;
+    fb:prevalence 0.101251 ;
+    fb:riskIndex 0.709772 ;
+    fb:severity 7.01 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 7.05 .
+
+he:cat_tartalom_es_modszertan__tananyagok_es_forrasok_minosege a fb:ProblemCategory ;
+    fb:affectedUnits 79 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__tananyagok_es_forrasok_minosege ;
+    fb:conditionalPrevalence 0.154599 ;
+    fb:impactIndex 7.086979 ;
+    fb:opinionCount 137 ;
+    fb:potentialExposure 258 ;
+    fb:prevalence 0.089875 ;
+    fb:riskIndex 0.647099 ;
+    fb:severity 7.2 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.0 .
+
+he:cat_tartalom_es_modszertan__tartalmi_erdekesseg_es_valtozatossag a fb:ProblemCategory ;
+    fb:affectedUnits 40 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__tartalmi_erdekesseg_es_valtozatossag ;
+    fb:conditionalPrevalence 0.078278 ;
+    fb:impactIndex 5.60311 ;
+    fb:opinionCount 48 ;
+    fb:potentialExposure 153 ;
+    fb:prevalence 0.045506 ;
+    fb:riskIndex 0.285779 ;
+    fb:severity 6.28 ;
+    fb:severityLLM 6.0 ;
+    fb:severitySentiment 7.4 .
+
+he:cat_tartalom_es_modszertan__tartalmi_pontossag_es_korszeruseg a fb:ProblemCategory ;
+    fb:affectedUnits 20 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__tartalmi_pontossag_es_korszeruseg ;
+    fb:conditionalPrevalence 0.039139 ;
+    fb:impactIndex 5.898218 ;
+    fb:opinionCount 30 ;
+    fb:potentialExposure 60 ;
+    fb:prevalence 0.022753 ;
+    fb:riskIndex 0.1843 ;
+    fb:severity 8.1 ;
+    fb:severityLLM 8.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_tartalom_es_modszertan__tartalmi_relevancia_es_szakmai_alkalmazhatosag a fb:ProblemCategory ;
+    fb:affectedUnits 59 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__tartalmi_relevancia_es_szakmai_alkalmazhatosag ;
+    fb:conditionalPrevalence 0.11546 ;
+    fb:impactIndex 6.920367 ;
+    fb:opinionCount 94 ;
+    fb:potentialExposure 210 ;
+    fb:prevalence 0.067122 ;
+    fb:riskIndex 0.489989 ;
+    fb:severity 7.3 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.5 .
+
+he:cat_tartalom_es_modszertan__tematikai_lefedettseg_es_aranyok a fb:ProblemCategory ;
+    fb:affectedUnits 50 ;
+    fb:categoryAspect he:aspect_tartalom_es_modszertan ;
+    fb:categorySubaspect he:sub_tartalom_es_modszertan__tematikai_lefedettseg_es_aranyok ;
+    fb:conditionalPrevalence 0.097847 ;
+    fb:impactIndex 6.464698 ;
+    fb:opinionCount 71 ;
+    fb:potentialExposure 158 ;
+    fb:prevalence 0.056883 ;
+    fb:riskIndex 0.409556 ;
+    fb:severity 7.2 ;
+    fb:severityLLM 7.0 ;
+    fb:severitySentiment 8.0 .
+
+he:level_Course a fb:InterventionLevel ;
+    rdfs:label "Course"@en .
+
+he:level_Institution a fb:InterventionLevel ;
+    rdfs:label "Institution"@en .
+
+he:level_Instructor a fb:InterventionLevel ;
+    rdfs:label "Instructor"@en .
+
+he:level_Program a fb:InterventionLevel ;
+    rdfs:label "Program"@en .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__other_too_vague a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "túl általános, túl rövid vagy a taxonómián belül megbízhatóan nem besorolható vélemény."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "OTHER_TOO_VAGUE"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__humor_hasznalati_modja a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "A humor alkalmazásának jellege, célja és határai, különösen annak oldó, kapcsolatteremtő vagy bántó, agresszív, illetve határsértő volta."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Humor használati módja"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__other_too_vague a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "túl általános, túl rövid vagy a taxonómián belül megbízhatóan nem besorolható vélemény."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "OTHER_TOO_VAGUE"@hu .
+
+he:sub_interakcio_es_bevonodas__other_too_vague a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "túl általános, túl rövid vagy a taxonómián belül megbízhatóan nem besorolható vélemény."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "OTHER_TOO_VAGUE"@hu .
+
+he:sub_kozossegi_beagyazottsag__csoportkohezio a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "A hallgatói csoport egészének összeszokottsága, egysége, összhangja és összetartó működése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Csoportkohézió"@hu .
+
+he:sub_kozossegi_beagyazottsag__egyetemi_kozeleti_kapcsolodas a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "Az egyetemi rendezvényekről, programokról és közösségi életről való tájékozódás, valamint az azokba történő bekapcsolódás."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Egyetemi közéleti kapcsolódás"@hu .
+
+he:sub_kozossegi_beagyazottsag__kortarskapcsolatok_kialakulasa a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "Ismeretségek, társaságok és hallgatótársi kapcsolatok létrejötte, elmélyülése vagy elmaradása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Kortárskapcsolatok kialakulása"@hu .
+
+he:sub_kozossegi_beagyazottsag__kozos_tevekenysegek_kozossegi_hatasa a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "Az együtt végzett órai, alkotó, énekes, kulturális vagy más tevékenységek hatása a résztvevők kapcsolódására és közösségi összhangjára."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Közös tevékenységek közösségi hatása"@hu .
+
+he:sub_kozossegi_beagyazottsag__kozossegi_kozvetitok_szerepe a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "Az oktatók és más meghatározó szereplők hozzájárulása a hallgatók összekapcsolásához, tájékoztatásához és intézményi beágyazódásához."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Közösségi közvetítők szerepe"@hu .
+
+he:sub_kozossegi_beagyazottsag__nemzetkozi_hallgatoi_integracio a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "A hazai és külföldi hallgatók befogadása, egymáshoz kapcsolódása és beilleszkedése a nemzetközi hallgatói közegben."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Nemzetközi hallgatói integráció"@hu .
+
+he:sub_kozossegi_beagyazottsag__other_too_vague a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "túl általános, túl rövid vagy a taxonómián belül megbízhatóan nem besorolható vélemény."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "OTHER_TOO_VAGUE"@hu .
+
+he:sub_kozossegi_beagyazottsag__szakmai_es_intezmenyi_kozossegi_identitas a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "Az intézethez, karhoz, pedagógiai irányzathoz vagy más szakmai-intézményi közösséghez fűződő azonosulás és kötődés."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Szakmai és intézményi közösségi identitás"@hu .
+
+he:sub_kozossegi_beagyazottsag__tarsas_befogadottsag_es_osszetartozaselmeny a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "Annak személyes megélése, hogy valaki a közösséghez tartozik, annak elfogadott, bevont és szívesen látott tagja."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Társas befogadottság és összetartozásélmény"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__other_too_vague a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "túl általános, túl rövid vagy a taxonómián belül megbízhatóan nem besorolható vélemény."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "OTHER_TOO_VAGUE"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__other_too_vague a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "túl általános, túl rövid vagy a taxonómián belül megbízhatóan nem besorolható vélemény."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "OTHER_TOO_VAGUE"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__other_too_vague a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "túl általános, túl rövid vagy a taxonómián belül megbízhatóan nem besorolható vélemény."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "OTHER_TOO_VAGUE"@hu .
+
+he:sub_tartalom_es_modszertan__other_too_vague a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "Túl általános, túl rövid vagy a taxonómián belül megbízhatóan nem besorolható vélemény."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "OTHER_TOO_VAGUE"@hu .
+
+fb:about a owl:ObjectProperty ;
+    rdfs:domain fb:FeedbackDocument ;
+    rdfs:range fb:OrgUnit .
+
+fb:affectedUnits a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+fb:assignedLevel a owl:ObjectProperty ;
+    rdfs:domain fb:ProblemCategory ;
+    rdfs:range fb:InterventionLevel .
+
+fb:categoryAspect a owl:ObjectProperty ;
+    rdfs:domain fb:ProblemCategory ;
+    rdfs:range fb:Aspect .
+
+fb:categorySubaspect a owl:ObjectProperty ;
+    rdfs:domain fb:ProblemCategory ;
+    rdfs:range fb:Subaspect .
+
+fb:conditionalPrevalence a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+fb:derivedFrom a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain fb:OpinionUnit ;
+    rdfs:range fb:FeedbackDocument .
+
+fb:hasAspect a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain fb:OpinionUnit ;
+    rdfs:range fb:Aspect .
+
+fb:hasSubaspect a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain fb:OpinionUnit ;
+    rdfs:range fb:Subaspect .
+
+fb:impactIndex a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+fb:opinionCount a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+fb:partOf a owl:ObjectProperty ;
+    rdfs:domain fb:OrgUnit ;
+    rdfs:range fb:OrgUnit .
+
+fb:polarity a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+fb:potentialExposure a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+fb:prevalence a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+fb:respondents a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+fb:riskIndex a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+fb:sentimentScore a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+fb:severity a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+fb:severityLLM a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+fb:severitySentiment a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+fb:span a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__ertekeles_kovetkezetessege_objektivitasa_es_meltanyossaga a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "Az értékelési szabályok stabil, személytől, alkalomtól vagy oktatói hangulattól független alkalmazása, az egyenlő bánásmód és a teljesítménnyel arányos minősítés."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Consistency, objectivity and fairness of grading"@en,
+        "Értékelés következetessége, objektivitása és méltányossága"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__ertekelesi_formak_valaszthatosag_es_teljesitesszervezes a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A szóbeli, írásbeli, projekt-, prezentációs és más értékelési formák alkalmazása és választhatósága, továbbá az egyéni és csoportos teljesítés, a csapatméret és az egyéni hozzájárulás kezelése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Assessment formats, options and organization"@en,
+        "Értékelési formák, választhatóság és teljesítésszervezés"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__feladatmennyiseg_es_munkaterheles_aranyossaga a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A feladatok és számonkérések mennyisége, terjedelme és összes munkaigénye, különösen a kreditértékhez, a jegybeli súlyhoz és a tantárgy jelentőségéhez viszonyítva."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Proportionality of tasks and workload"@en,
+        "Feladatmennyiség és munkaterhelés arányossága"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__idokeretek_hataridok_es_szamonkeresi_idopontok a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A vizsgákon és zárthelyiken rendelkezésre álló idő, a beadási határidők, valamint a számonkérések időzítése és hallgatói igényekhez való igazíthatósága."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Time limits, deadlines and exam dates"@en,
+        "Időkeretek, határidők és számonkérési időpontok"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__javitasi_es_potlasi_lehetosegek a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A sikertelen, elmulasztott vagy gyengébb teljesítmények megismétlésének, javításának és pótlásának lehetőségei, feltételei és alkalomszáma."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Opportunities for resits and corrections"@en,
+        "Javítási és pótlási lehetőségek"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__kovetelmenyek_es_feladatkiirasok_egyertelmusege a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A teljesítési feltételek, a feladatok száma és rendje, valamint a beadandók, vizsgakérdések és kapcsolódó útmutatók előzetes, pontos és érthető közlése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Clarity of requirements and assignment briefs"@en,
+        "Követelmények és feladatkiírások egyértelműsége"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__pontozasi_kriteriumok_ponthatarok_es_jegykepzes a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A pontozási és osztályozási szempontok, a teljesítményszintekhez tartozó ponthatárok, valamint az egyes vizsgák, beadandók, projektek és más elemek súlya a félévi jegyben."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Scoring criteria, grade thresholds and grading"@en,
+        "Pontozási kritériumok, ponthatárok és jegyképzés"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__reszvetel_feleves_munka_es_tobbletteljesitmeny_beszamitasa a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "Az órai jelenlét, aktivitás, fejlődés és egész féléves munka értékelési szerepe, valamint a pluszpontok, önkéntes feladatok, prezentációk és megajánlott jegyek révén elérhető további pont- vagy jegyszerzési utak."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Credit for participation, term work and extra effort"@en,
+        "Részvétel, féléves munka és többletteljesítmény beszámítása"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__segedeszkoz_hasznalat_szabalyai a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A képletgyűjtemények, számológépek, internetes források, mesterséges intelligencia és más segédeszközök használatának értékeléshez kapcsolódó szabályai."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Rules on permitted aids"@en,
+        "Segédeszköz-használat szabályai"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__szamonkeresek_nehezsege_es_teljesithetosege a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A vizsgák, zárthelyik és feladatok nehézségi szintje, összetettsége és reális teljesíthetősége az elvárható felkészülés mellett."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Difficulty and attainability of assessments"@en,
+        "Számonkérések nehézsége és teljesíthetősége"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__tananyaghoz_es_tudascelokhoz_valo_illeszkedes a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "Annak mértéke, hogy a számonkérés a tanított, gyakorolt vagy előre kijelölt anyagra épül-e, és alkalmas-e a tényleges, gyakorlati vagy szakmailag releváns tudás mérésére."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Alignment with course material and learning goals"@en,
+        "Tananyaghoz és tudáscélokhoz való illeszkedés"@hu .
+
+he:sub_ertekelesi_rendszer_es_visszacsatolas__visszajelzes_elerhetosege_minosege_es_idoszerusege a fb:Subaspect ;
+    skos:broader he:aspect_ertekelesi_rendszer_es_visszacsatolas ;
+    skos:definition "A teljesítményre adott visszajelzés rendelkezésre állása és rendszeressége, konkrétsága és fejlesztő használhatósága, valamint a javítás és az eredményközlés gyorsasága."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Availability, quality and timeliness of feedback"@en,
+        "Visszajelzés elérhetősége, minősége és időszerűsége"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__banasmod_meltanyossaga a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "A hallgatók és hallgatói csoportok következetes, egyenlő és elfogulatlan kezelése, illetve a kivételezés vagy hátrányos megkülönböztetés megjelenése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Fairness of treatment"@en,
+        "Bánásmód méltányossága"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__banasmod_tiszteletteljessege_es_kommunikacios_hangneme a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "A hallgatói méltóság megőrzése, valamint a megszólalások kulturáltsága, udvariassága és érzelmi hangneme. Nem ide tartoznak a konkrét személyes minősítések és a fenyegetések."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Respectful treatment and tone of communication"@en,
+        "Bánásmód tiszteletteljessége és kommunikációs hangneme"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__erzelmi_legkor_es_pszichologiai_hatas a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "Az órai atmoszféra, valamint az oktatási helyzet hallgatói nyugalomra, biztonságérzetre, önbizalomra, stresszre, szorongásra vagy félelemre gyakorolt hatása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Emotional climate and psychological impact"@en,
+        "Érzelmi légkör és pszichológiai hatás"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__hallgatoi_kerdesek_keresek_es_megszolalasok_kezelese a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "A kérdések, kérések, válaszok és vélemények fogadása, illetve annak lehetősége, hogy a hallgatók ezekkel félelem nélkül fordulhassanak az oktatóhoz."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Handling of student questions, requests and contributions"@en,
+        "Hallgatói kérdések, kérések és megszólalások kezelése"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__hatalmi_pozicio_es_hallgatoi_autonomia_kezelese a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "Az oktatói tekintély és pozíció gyakorlásának módja, valamint a hallgatók felnőtt, önálló partnerként való elismerése vagy alárendelt, gyermeki szerepbe helyezése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Use of power and respect for student autonomy"@en,
+        "Hatalmi pozíció és hallgatói autonómia kezelése"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__indulat_es_konfliktuskezeles a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "A feszültségek, nézeteltérések és oktatói indulatok kezelési módja, beleértve a határozottság, agresszió, provokáció, kötekedés és fenyegetés megjelenését."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Temper and conflict handling"@en,
+        "Indulat- és konfliktuskezelés"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__interperszonalis_viszonyulas_es_erzelmi_jelenlet a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "Az oktató hallgatók felé mutatott általános emberi hozzáállása, jó- vagy rosszindulata, közvetlensége, valamint érzelmi tónusa és kiszámíthatósága."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Interpersonal attitude and emotional presence"@en,
+        "Interperszonális viszonyulás és érzelmi jelenlét"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__szemelyes_minositesek_modja a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "A hallgatók személyiségére, képességeire, alkalmasságára vagy munkájának eredetére vonatkozó megjegyzések tartalma, formája, diszkréciója és megszégyenítő hatása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Personal remarks about students"@en,
+        "Személyes minősítések módja"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__szemelyes_szakmai_es_testi_hatarok_kezelese a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "Az oktatói szerep, a személyes vélemények és a testi kontaktus megfelelő kereteinek megtartása, illetve e keretek átlépése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Respect for personal, professional and physical boundaries"@en,
+        "Személyes, szakmai és testi határok kezelése"@hu .
+
+he:sub_erzelmi_es_pszichologiai_biztonsag__turelem_empatia_es_szemelyes_odafigyeles_merteke a fb:Subaspect ;
+    skos:broader he:aspect_erzelmi_es_pszichologiai_biztonsag ;
+    skos:definition "Az oktató nyugodt és kitartó reagálása a hallgatói hibákra és nehézségekre, a hallgatói érzések és helyzetek megértésére való törekvése, valamint a hogylétük és egyéni problémáik észlelése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Patience, empathy and personal attention"@en,
+        "Türelem, empátia és személyes odafigyelés mértéke"@hu .
+
+he:sub_interakcio_es_bevonodas__csoportmunka_szervezese a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "A páros és csoportos feladatok alkalmazása, gyakorisága és órai szerepe, valamint a csoportok kialakításának módja."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Organization of group work"@en,
+        "Csoportmunka szervezése"@hu .
+
+he:sub_interakcio_es_bevonodas__csoporton_beluli_hozzajarulas_es_munkamegosztas a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "A csoporttagok közös feladathoz való hozzájárulásának mértéke, valamint a munka és a terhek egymás közötti eloszlása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Contribution and division of labour within groups"@en,
+        "Csoporton belüli hozzájárulás és munkamegosztás"@hu .
+
+he:sub_interakcio_es_bevonodas__egyuttmukodesi_onallosag a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "A hallgatók önálló gondolkodási, döntési és problémamegoldási mozgástere a közösen végzett feladatok során."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Autonomy in collaboration"@en,
+        "Együttműködési önállóság"@hu .
+
+he:sub_interakcio_es_bevonodas__figyelmi_es_elmenyszeru_bevonodas a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "Az óra figyelemfenntartó, elmélyülést segítő, energikus és élvezetes jellege, beleértve az óralátogatási kedvre gyakorolt hatását."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Attention and experiential engagement"@en,
+        "Figyelmi és élményszerű bevonódás"@hu .
+
+he:sub_interakcio_es_bevonodas__hallgatok_kozotti_kommunikacio a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "A hallgatók egymással folytatott párbeszéde, kapcsolódása és tapasztalatcseréje, beleértve az eltérő hátterű résztvevők közötti kommunikációt."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Communication among students"@en,
+        "Hallgatók közötti kommunikáció"@hu .
+
+he:sub_interakcio_es_bevonodas__kerdesalapu_bevonas a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "A hallgatók oktatói kérdésekkel történő aktivizálása, ideértve a kérdések érthetőségét, relevanciáját és a válaszadásra biztosított lehetőséget."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Question-based involvement"@en,
+        "Kérdésalapú bevonás"@hu .
+
+he:sub_interakcio_es_bevonodas__kozos_feldolgozas_es_produktummegosztas a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "A feladatok, megoldások és vélemények közös átbeszélése, összevetése és gyakorlása, valamint a hallgatói munkák és eredmények bemutatása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Joint processing and sharing of work"@en,
+        "Közös feldolgozás és produktummegosztás"@hu .
+
+he:sub_interakcio_es_bevonodas__oktato_hallgato_parbeszed_es_kapcsolodas a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "Az oktató és a hallgatók közötti kommunikáció közvetlensége és kölcsönössége, beleértve a megszólalási lehetőséget, a figyelmes meghallgatást és a személyes kontaktust."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Instructor–student dialogue and connection"@en,
+        "Oktató–hallgató párbeszéd és kapcsolódás"@hu .
+
+he:sub_interakcio_es_bevonodas__partneri_reszvetel_es_velemenybevonas a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "A hallgatók partnerként kezelése, álláspontjuk érdemi figyelembevétele a közös gondolkodásban és az őket érintő döntésekben."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Partnership and inclusion of student views"@en,
+        "Partneri részvétel és véleménybevonás"@hu .
+
+he:sub_interakcio_es_bevonodas__reszvetel_inkluzivitasa a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "Annak mértéke, hogy az interakció és a részvételi lehetőségek minden hallgató számára hozzáférhetők-e, és különböző hátterű vagy érdeklődésű résztvevőket is bevonnak-e."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Inclusiveness of participation"@en,
+        "Részvétel inkluzivitása"@hu .
+
+he:sub_interakcio_es_bevonodas__reszvetel_osztonzese a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "Az oktató törekvése és alkalmazott eszközei a hallgatói megszólalás, aktivitás és órai közreműködés motiválására."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Encouragement of participation"@en,
+        "Részvétel ösztönzése"@hu .
+
+he:sub_interakcio_es_bevonodas__tanorai_interaktivitas_es_hallgatoi_aktivitas a fb:Subaspect ;
+    skos:broader he:aspect_interakcio_es_bevonodas ;
+    skos:definition "Az óra egészére jellemző interakció intenzitása, valamint a hallgatók tényleges részvételi szintje, ha a vélemény nem nevez meg konkrét interakciós módszert."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "In-class interactivity and student activity"@en,
+        "Tanórai interaktivitás és hallgatói aktivitás"@hu .
+
+he:sub_kozossegi_beagyazottsag__kozossegek_kozotti_megbecsules_es_statusz a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "A különböző szakokhoz, karokhoz vagy hallgatói csoportokhoz tartozók egymás iránti elfogadása, megbecsülése és érzékelt társas státusza."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Esteem and status between communities"@en,
+        "Közösségek közötti megbecsülés és státusz"@hu .
+
+he:sub_kozossegi_beagyazottsag__kozossegi_hagyomanyok_es_folytonossag a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "A közös szakmai örökség, évfordulók, rendezvények és meghatározó személyek szerepe a közösség fennmaradásában és folytonosságában."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Community traditions and continuity"@en,
+        "Közösségi hagyományok és folytonosság"@hu .
+
+he:sub_kozossegi_beagyazottsag__tarsas_komfort_a_csoportban a fb:Subaspect ;
+    skos:broader he:aspect_kozossegi_beagyazottsag ;
+    skos:definition "A csoporttársakkal való együttlét és közös kurzusrészvétel során megélt társas könnyedség, biztonság vagy feszültség."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Social comfort in the group"@en,
+        "Társas komfort a csoportban"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__egyeni_figyelem_es_motivacios_tamogatas a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "A hallgatók megismerésére és sajátos nehézségeire fordított személyes figyelem, valamint biztatásuk és tanulási részvételük ösztönzése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Individual attention and motivational support"@en,
+        "Egyéni figyelem és motivációs támogatás"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__elerhetoseg_kapcsolattartas_es_konzultacio a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "Az oktató hozzáférhetősége, a kapcsolatfelvételi csatornák használhatósága, valamint az órán kívüli vagy órarendi konzultáció lehetősége."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Availability, communication and consultation"@en,
+        "Elérhetőség, kapcsolattartás és konzultáció"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__feladat_felkeszules_es_tanulastamogatas a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "A beadandók, vizsgák és más tanulmányi feladatok teljesítéséhez, illetve az önálló tanuláshoz nyújtott konkrét útmutatás, példa, tanács és forrás."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Support for assignments, preparation and learning"@en,
+        "Feladat-, felkészülés- és tanulástámogatás"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__jelenlet_es_idobeli_megbizhatosag a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "Az órák és egyéb oktatási alkalmak megtartásának folytonossága, a pontos érkezés, valamint a teljes előírt időkeretben való jelenlét."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Presence and punctuality"@en,
+        "Jelenlét és időbeli megbízhatóság"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__kerdesek_es_megertesi_nehezsegek_kezelese a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "A tananyaggal kapcsolatos hallgatói kérdések fogadása és megválaszolása, valamint a nem értett részek újbóli vagy más megközelítésű elmagyarázása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Handling of questions and comprehension difficulties"@en,
+        "Kérdések és megértési nehézségek kezelése"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__oktatasi_nyelvi_kompetencia a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "Az oktatás nyelvének olyan szintű használata, amely lehetővé teszi a pontos, érthető magyarázatot és segítségnyújtást."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Language competence in teaching"@en,
+        "Oktatási nyelvi kompetencia"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__oktatoi_elkotelezettseg_felelossegvallalas_es_hitelesseg a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "A tanításba fektetett energia és lelkesedés, az oktatói kötelezettségek komolyan vétele, valamint a szakmai-pedagógiai szerep hiteles képviselete."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Instructor commitment, responsibility and credibility"@en,
+        "Oktatói elkötelezettség, felelősségvállalás és hitelesség"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__orai_felkeszultseg_es_oktatoi_gyakorlottsag a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "Az egyes foglalkozások előzetes átgondoltsága, rendezettsége, valamint az oktató tanítási rutinja és magabiztossága."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Class preparation and teaching experience"@en,
+        "Órai felkészültség és oktatói gyakorlottság"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__problemak_hallgatoi_jelzesek_es_igenyek_kezelese a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "A hallgatói nehézségek, kérések, észrevételek és visszajelzések befogadása, kivizsgálása és megoldáskereső kezelése, beleértve az indokolt alkalmazkodást is."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Handling of problems, student concerns and needs"@en,
+        "Problémák, hallgatói jelzések és igények kezelése"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__szaktudas_es_szakmai_naprakeszseg a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "Az oktató tárgyi és szakmai tudásának mélysége, pontossága, gyakorlati relevanciája és aktualitása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Subject expertise and currency"@en,
+        "Szaktudás és szakmai naprakészség"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__tajekoztatas_minosege a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "A tantárggyal, követelményekkel, feladatokkal és vizsgákkal kapcsolatos oktatói információk teljessége, pontossága és egyértelműsége."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Quality of information provided"@en,
+        "Tájékoztatás minősége"@hu .
+
+he:sub_oktato_jelenlete_es_tamogatas__valaszadas_es_utankovetes a fb:Subaspect ;
+    skos:broader he:aspect_oktato_jelenlete_es_tamogatas ;
+    skos:definition "A hallgatói megkeresésekre adott válaszok időszerűsége és érdemisége, továbbá az ígéretek és későbbre vállalt intézkedések teljesítése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Responsiveness and follow-up"@en,
+        "Válaszadás és utánkövetés"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__elmelet_gyakorlat_osszehangolasa a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "Az elméleti és gyakorlati elemek tartalmi kapcsolata, sorrendje, időbeli közelsége és egymásra épülése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Coordination of theory and practice"@en,
+        "Elmélet–gyakorlat összehangolása"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__eloismereti_illeszkedes a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "A kurzus feltételezett bemeneti tudásának, formális előfeltételeinek és a hallgatók eltérő előképzettségének összehangolása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Fit with prior knowledge"@en,
+        "Előismereti illeszkedés"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__feladat_es_tananyagkozzeteteli_rend a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "A részfeladatok, prezentációk és egyéb tanulási tevékenységek sorrendje és időzítése, valamint a segédanyagok és feladatleírások közzétételének és módosításának rendje."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Schedule for releasing tasks and materials"@en,
+        "Feladat- és tananyagközzétételi rend"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__haladasi_tempo_es_tanulasi_rugalmassag a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "A tananyag-feldolgozás gyorsasága, valamint az egyéni tempó, érdeklődési irányok és választható tanulási útvonalak támogatása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Pace of progress and learning flexibility"@en,
+        "Haladási tempó és tanulási rugalmasság"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__helyszin_es_gyakorlatszervezes a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "A tantermek, gyakorlati helyek és választható helyszínek alkalmassága, elérhetősége, kapacitása és szervezési megbízhatósága."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Organization of venues and practicals"@en,
+        "Helyszín- és gyakorlatszervezés"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__modularis_tagolas a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "A kurzus modulokra, résztárgyakra, csoportokra, illetve elkülönülő tartalmi vagy foglalkozási blokkokra bontásának módja."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Modular organization"@en,
+        "Moduláris tagolás"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__orablokkok_szunetrend_es_idogazdalkodas a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "Az alkalmak hossza és részekre bontása, a szünetek elhelyezése, az órakezdés pontossága, valamint a foglalkozási idő órán belüli felhasználása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Class blocks, breaks and time management"@en,
+        "Órablokkok, szünetrend és időgazdálkodás"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__orarendi_es_feleves_utemezes_folytonossag a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "Az órák napjának és idősávjának kialakítása, más kurzusokkal való összehangolása, a féléves alkalmak és mérföldkövek előzetes rögzítettsége, továbbá az elmaradások és pótlások szervezése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Timetabling, term scheduling and continuity"@en,
+        "Órarendi és féléves ütemezés, folytonosság"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__szerkezeti_koherencia_sorrend_es_progresszio a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "A kurzusrészek és témák belső logikája, követhetősége, egymásra épülése, sorrendje, valamint az alapoktól az összetettebb elemek felé vezető fokozatosság."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Structural coherence, sequence and progression"@en,
+        "Szerkezeti koherencia, sorrend és progresszió"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__tantervi_statusz_es_sulyozas a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "A kurzus kötelező vagy választható jellege, kreditértéke, akkreditálása és a képzés egészén belül elfoglalt helye."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Curricular status and weighting"@en,
+        "Tantervi státusz és súlyozás"@hu .
+
+he:sub_strukturaltsag_es_kurzusdesign__tartalmi_fokusz_terjedelem_es_temasulyozas a fb:Subaspect ;
+    skos:broader he:aspect_strukturaltsag_es_kurzusdesign ;
+    skos:definition "A lefedett témák köre, lehatárolása, ismétlődése, a kurzuscélhoz vagy megnevezéshez való illeszkedése, valamint a rendelkezésre álló idő témák közötti elosztása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Content focus, scope and topic weighting"@en,
+        "Tartalmi fókusz, terjedelem és témasúlyozás"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__belepes_es_hozzaferes_kezeles a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A platformokhoz és védett tartalmakhoz kapcsolódó bejelentkezés, jelszóhasználat, jogosultságkezelés és ismételt hozzáférés folyamata."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Login and access management"@en,
+        "Belépés és hozzáférés-kezelés"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__digitalis_funkciok_integracio_es_kihasznalas a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A digitális eszközök rendelkezésre álló funkcióinak köre, más feladatokkal vagy rendszerekkel való összekapcsolhatósága és lehetőségeik tényleges használata."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Digital features, integration and use"@en,
+        "Digitális funkciók, integráció és kihasználás"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__digitalis_tananyagok_elerhetosege_es_teljessege a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A diasorok, könyvek, videók, feladatok, megoldások és más tanulási erőforrások online közzétételének megléte és teljessége, a szakmai minőségüktől függetlenül."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Availability and completeness of digital materials"@en,
+        "Digitális tananyagok elérhetősége és teljessége"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__feluleti_kezelhetoseg_es_vizualis_attekinthetoseg a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A platformok és digitális dokumentumok navigálhatósága, interakcióinak egyszerűsége, olvashatósága, elrendezése és információs sűrűsége."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Interface usability and visual clarity"@en,
+        "Felületi kezelhetőség és vizuális áttekinthetőség"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__kompatibilitas_es_konfiguracio a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A szoftverek operációs rendszerekkel és verziókkal való együttműködése, valamint a nyelvi, billentyűzet- és egyéb szükséges beállítások kezelhetősége."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Compatibility and configuration"@en,
+        "Kompatibilitás és konfiguráció"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__kozzetetel_es_online_eleresi_informaciok_idozitese a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A digitális anyagok, óralinkek, időpontok és órarendi információk szükséglethez igazodó, időben történő és egyértelmű közlése."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Timing of publication and online access information"@en,
+        "Közzététel és online elérési információk időzítése"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__kurzusfelulet_szervezettsege_es_az_anyagok_megtalalhatosaga a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A kurzusfelület logikus tagolása, a fájlok és linkek azonosíthatósága, visszakereshetősége, valamint a közzétételi csatornák következetes vagy szétszórt használata."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Organization of the course site and findability of materials"@en,
+        "Kurzusfelület szervezettsége és az anyagok megtalálhatósága"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__letoltes_offline_hasznalat_es_visszanezhetoseg a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A digitális anyagok letöltésének, helyi vagy nyomtatott használatának, illetve későbbi elérésének lehetősége ismétléshez, pótláshoz vagy felkészüléshez."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Downloading, offline use and recordings"@en,
+        "Letöltés, offline használat és visszanézhetőség"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__multimedias_technikai_minoseg a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "Az online videók és hanganyagok technikai használhatósága, különösen a kép, a hang és ezek szinkronjának minősége."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Technical quality of multimedia"@en,
+        "Multimédiás technikai minőség"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__platform_es_eszkozvalasztas a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "Az alkalmazott oktatási platform, IDE vagy más digitális eszköz feladathoz való alkalmassága, összetettsége és a lehetséges alternatívákhoz viszonyított megválasztása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Choice of platforms and tools"@en,
+        "Platform- és eszközválasztás"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__szoftverelerhetoseg_es_licenceles a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "Az oktatáshoz használt szoftverek ingyenes vagy intézményi elérhetősége, valamint a licencek és használati jogosultságok megszerzésének módja."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Software availability and licensing"@en,
+        "Szoftverelérhetőség és licencelés"@hu .
+
+he:sub_tanulast_segito_digitalis_kornyezet__technikai_megbizhatosag a fb:Subaspect ;
+    skos:broader he:aspect_tanulast_segito_digitalis_kornyezet ;
+    skos:definition "A platformok, virtuális gépek és programok stabil indulása, folyamatos működése, válaszkészsége és hibamentessége."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Technical reliability"@en,
+        "Technikai megbízhatóság"@hu .
+
+he:sub_tartalom_es_modszertan__elmelet_gyakorlat_kapcsolata a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "Az elméleti ismeretek és a gyakorlati alkalmazás aránya, valamint a két elem összekapcsolásának módja."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Link between theory and practice"@en,
+        "Elmélet–gyakorlat kapcsolata"@hu .
+
+he:sub_tartalom_es_modszertan__eloismeretekhez_es_celcsoporthoz_illeszkedes a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A tartalom és a példák megfelelése a hallgatók meglévő tudásának, szakjának, képzési hátterének, életkorának és várható igényeinek."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Fit with prior knowledge and target group"@en,
+        "Előismeretekhez és célcsoporthoz illeszkedés"@hu .
+
+he:sub_tartalom_es_modszertan__feldolgozasi_tempo a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "Az új fogalmak, magyarázatok és feladatlépések bemutatásának sebessége, valamint a megértésre, gyakorlásra és ismétlésre hagyott idő."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Pace of coverage"@en,
+        "Feldolgozási tempó"@hu .
+
+he:sub_tartalom_es_modszertan__magyarazat_es_tartalmi_kifejtes_kovethetosege a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A fogalmak, képletek, eljárások és összefüggések magyarázatának világossága, részletessége, logikai rendezettsége és fókuszáltsága."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Clarity of explanations and exposition"@en,
+        "Magyarázat és tartalmi kifejtés követhetősége"@hu .
+
+he:sub_tartalom_es_modszertan__nyelvi_hozzaferhetoseg_es_eloadasmod a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "Az oktatás nyelvválasztásának, nyelvezetének, kiejtésének, hallhatóságának és megfogalmazásának érthetősége, valamint az előadói stílus dinamizmusa és figyelemfenntartó jellege."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Linguistic accessibility and delivery"@en,
+        "Nyelvi hozzáférhetőség és előadásmód"@hu .
+
+he:sub_tartalom_es_modszertan__peldak_szemlelteto_es_szakmai_minosege a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A példák érthetősége, szemléltető ereje, aktualitása, szakmai hitelessége és kapcsolata a tanult fogalmakkal."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Illustrative and professional quality of examples"@en,
+        "Példák szemléltető és szakmai minősége"@hu .
+
+he:sub_tartalom_es_modszertan__szakmai_melyseg_es_nehezsegi_szint a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A tananyag részletessége, szakmai összetettsége és megkövetelt gondolkodási szintje az alapozótól a haladó szintig."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Depth and difficulty level"@en,
+        "Szakmai mélység és nehézségi szint"@hu .
+
+he:sub_tartalom_es_modszertan__tananyagok_es_forrasok_minosege a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A diák, jegyzetek, videók, feladatsorok, könyvek, webes anyagok és más források szakmai hitelessége, pontossága, elérhetősége és tanulhatósága."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Quality of learning materials and resources"@en,
+        "Tananyagok és források minősége"@hu .
+
+he:sub_tartalom_es_modszertan__tartalmi_erdekesseg_es_valtozatossag a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A témák sokszínűsége, érdeklődést keltő, gondolatébresztő vagy éppen száraz és egyhangú jellege."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Interest and variety of content"@en,
+        "Tartalmi érdekesség és változatosság"@hu .
+
+he:sub_tartalom_es_modszertan__tartalmi_pontossag_es_korszeruseg a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A bemutatott fogalmak, számítások, kódok és módszerek szakmai helyessége, belső következetessége, egyértelműsége és aktualitása."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Accuracy and currency of content"@en,
+        "Tartalmi pontosság és korszerűség"@hu .
+
+he:sub_tartalom_es_modszertan__tartalmi_relevancia_es_szakmai_alkalmazhatosag a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A tananyag kapcsolódása a tantárgy, a képzés és a szakterület céljaihoz, valamint felhasználhatósága valós élethelyzetekben és későbbi szakmai feladatokban."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Relevance and professional applicability of content"@en,
+        "Tartalmi relevancia és szakmai alkalmazhatóság"@hu .
+
+he:sub_tartalom_es_modszertan__tematikai_lefedettseg_es_aranyok a fb:Subaspect ;
+    skos:broader he:aspect_tartalom_es_modszertan ;
+    skos:definition "A szükséges témák jelenléte, a kimaradó vagy oda nem illő témák köre, valamint az egyes témakörökre helyezett hangsúlyok aránya."@hu ;
+    skos:inScheme he:PedagogicalOntology ;
+    skos:prefLabel "Topic coverage and balance"@en,
+        "Tematikai lefedettség és arányok"@hu .
+
+fb:FeedbackDocument a owl:Class ;
+    rdfs:comment "One open-ended feedback response."@en .
+
+fb:OpinionUnit a owl:Class ;
+    rdfs:comment "Atomic opinion unit: a verbatim span evaluating one target from one perspective."@en .
+
+fb:OrgUnit a owl:Class ;
+    rdfs:comment "Evaluated organizational unit (course, program, faculty, institution)."@en .
+
+fb:InterventionLevel a owl:Class ;
+    rdfs:comment "Admissible organizational level of intervention."@en .
+
+fb:Aspect a owl:Class ;
+    rdfs:comment "Human-defined top-level aspect."@en ;
+    rdfs:subClassOf skos:Concept .
+
+he:aspect_kozossegi_beagyazottsag a fb:Aspect ;
+    skos:prefLabel "Sense of community and belonging"@en,
+        "Közösségi beágyazottság"@hu ;
+    skos:topConceptOf he:PedagogicalOntology .
+
+he:aspect_erzelmi_es_pszichologiai_biztonsag a fb:Aspect ;
+    skos:prefLabel "Emotional and psychological safety"@en,
+        "Érzelmi és pszichológiai biztonság"@hu ;
+    skos:topConceptOf he:PedagogicalOntology .
+
+he:aspect_strukturaltsag_es_kurzusdesign a fb:Aspect ;
+    skos:prefLabel "Course structure and design"@en,
+        "Strukturáltság és kurzusdesign"@hu ;
+    skos:topConceptOf he:PedagogicalOntology .
+
+he:aspect_ertekelesi_rendszer_es_visszacsatolas a fb:Aspect ;
+    skos:prefLabel "Assessment system and feedback"@en,
+        "Értékelési rendszer és visszacsatolás"@hu ;
+    skos:topConceptOf he:PedagogicalOntology .
+
+he:aspect_interakcio_es_bevonodas a fb:Aspect ;
+    skos:prefLabel "Interaction and student engagement"@en,
+        "Interakció és bevonódás"@hu ;
+    skos:topConceptOf he:PedagogicalOntology .
+
+he:aspect_oktato_jelenlete_es_tamogatas a fb:Aspect ;
+    skos:prefLabel "Instructor presence and support"@en,
+        "Oktató jelenléte és támogatás"@hu ;
+    skos:topConceptOf he:PedagogicalOntology .
+
+he:aspect_tanulast_segito_digitalis_kornyezet a fb:Aspect ;
+    skos:prefLabel "Digital learning environment"@en,
+        "Tanulást segítő digitális környezet"@hu ;
+    skos:topConceptOf he:PedagogicalOntology .
+
+he:aspect_tartalom_es_modszertan a fb:Aspect ;
+    skos:prefLabel "Course content and pedagogy"@en,
+        "Tartalom és módszertan"@hu ;
+    skos:topConceptOf he:PedagogicalOntology .
+
+fb:ProblemCategory a owl:Class ;
+    rdfs:comment "Reified aspect-subaspect pair with the indicators computed from negative units."@en .
+
+fb:Subaspect a owl:Class ;
+    rdfs:comment "Data-induced, polarity-neutral sub-aspect; narrower than exactly one Aspect."@en ;
+    rdfs:subClassOf skos:Concept .
+
+he:PedagogicalOntology a skos:ConceptScheme ;
+    dcterms:title "Pedagogical ontology and induced sub-aspect taxonomy (higher education case, revision)"@en .
+
